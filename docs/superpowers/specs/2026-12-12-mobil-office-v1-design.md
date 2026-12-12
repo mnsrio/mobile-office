@@ -1,7 +1,7 @@
 # Mobil Office v1 — Dizayn sənədi
 
 Tarix: 2026-12-12
-Status: Təsdiq gözləyir
+Status: Təsdiq gözləyir (açıq suallar həll olunub)
 Əsas: `2026-12-13-mobil-office-handoff.md` (açıq suallar burada həll olunub)
 
 ## 1. Məqsəd və niyə
@@ -34,19 +34,28 @@ Rejim dəyişəndə daxil edilmiş məlumat qorunur. Seçilmiş rejim yadda saxl
    (gəlir vergisi, DSMF, işsizlikdən sığorta, icbari tibbi sığorta — işçi və
    işəgötürən payları). **Sektor seçimi** məcburidir: dövlət / neft-qaz /
    qeyri-neft-qaz özəl (qaydalar sektora görə fərqlənir).
+   - Ödəniş növləri v1: tam aylıq maaş və natamam ay (istehsalat təqvimi
+     ilə işlənmiş günlərə görə).
+   - Vergi güzəştləri (Vergi Məcəlləsi üzrə şəxsi güzəştlər: veteranlar,
+     əlilliyi olanlar və s.) v1-dədir; ətraflı rejimdə seçilir.
+   - Mükafat və iş vaxtından artıq iş — sonra.
 2. Məzuniyyət haqqı
 3. Xəstəlik vərəqəsi (müavinət)
 4. İşdən çıxma kompensasiyası
 5. İş stajı kalkulyatoru
 6. İstehsalat təqvimi (iş günləri, bayramlar, iş saatı norması)
-7. Əmr və müqavilə şablonları (doldurulan forma → PDF)
+7. Əmr və müqavilə şablonları (doldurulan forma → PDF). v1 siyahısı
+   *(Claude-un qərarı)*: əmək müqaviləsi; işə qəbul, məzuniyyət və işdən
+   çıxma əmrləri.
 
 **Maliyyə modulu**
 1. ƏDV (daxil/xaric)
 2. Sadələşdirilmiş vergi
-3. Gecikmə faizi (penya)
+3. Gecikmə faizi (penya) — v1-də yalnız Vergi Məcəlləsi üzrə vergi penyası
+   *(Claude-un qərarı)*
 4. Mərkəzi Bank məzənnəsi və valyuta çevirici
-5. Faktura/qaimə generatoru
+5. Faktura/qaimə generatoru — yalnız çap üçün PDF *(Claude-un qərarı)*;
+   rəsmi e-qaimə inteqrasiyası v1-də yoxdur (server və portal tələb edir)
 6. Məbləği sözlə yazmaq (az və ru)
 
 **Ümumi**
@@ -88,6 +97,9 @@ Rejim dəyişəndə daxil edilmiş məlumat qorunur. Seçilmiş rejim yadda saxl
 2. **Hesablama tarixlidir.** Hər `core` funksiyası hesablama tarixini
    parametr kimi alır və həmin tarixdə qüvvədə olan qaydanı seçir. Default:
    bu gün. Tarix seçimi ətraflı rejimdə görünür.
+   *(Claude-un qərarı)* Tarixçə dərinliyi: hazırda qüvvədə olan qaydalar +
+   son 12 ayda dəyişmiş qaydaların əvvəlki versiyası. Yüklənmiş ən köhnə
+   qaydadan əvvəlki tarix üçün alət hesablamır və səbəbini izah edir.
 3. **Rəqəmlər yalnız rəsmi mənbələrdən:** Vergi Məcəlləsi, Əmək Məcəlləsi,
    e-qanun.az, taxes.gov.az, DSMF, CBAR. Rus dilindəki terminlər də rəsmi rus
    mətnlərindən götürülür.
@@ -95,14 +107,15 @@ Rejim dəyişəndə daxil edilmiş məlumat qorunur. Seçilmiş rejim yadda saxl
    qaydanın (id + mənbə) istifadə olunduğunu qaytarır; UI bunu göstərir.
 5. **Testlər real nümunələrlə:** hər kalkulyator üçün ən azı bir neçə nümunə
    rəsmi kalkulyatorların və ya mühasibat nümunələrinin nəticəsi ilə
-   müqayisə edilir; nümunənin mənbəyi testdə qeyd olunur.
+   müqayisə edilir; nümunənin mənbəyi testdə qeyd olunur. İlkin mənbə:
+   taxes.gov.az-dakı rəsmi kalkulyator(lar) və rəsmi izahlı nümunələr.
+   *(Claude-un qərarı)* Qanun mətni ilə rəsmi kalkulyator fərqli nəticə
+   versə, qanun mətni əsasdır; fərq testdə və bu sənəddə qeyd olunur.
 6. **Pul hesablaması:** üzən nöqtə xətası olmamalıdır (qəpiklə tam ədəd və ya
    decimal kitabxana); yuvarlaqlaşdırma qaydası qanuna uyğun və bir yerdə.
-7. **Şəbəkə məhdudiyyəti (iş prosesi üçün):** Claude-un sessiyası hazırda
-   e-qanun.az, taxes.gov.az, DSMF və cbar.az-a çıxa bilmir. Qanun
-   məlumatlarını doldurmaq üçün ya bu hostlara icazə verilməli, ya da
-   istifadəçi müvafiq maddələrin mətnini təqdim etməlidir. Bu həll
-   olunmadan `data/` faylları doldurulmur (yer tutucu rəqəm də yazılmır).
+7. **Mənbələrə çıxış:** "mobile-office" bulud mühitində e-qanun.az,
+   taxes.gov.az, dsmf.gov.az və cbar.az icazəlidir (yoxlanıb). Mənbəsi
+   tapılmayan qayda üçün yer tutucu rəqəm yazılmır.
 
 ## 5. Yanaşmalar (qərar: A)
 
@@ -139,6 +152,9 @@ tək developer üçün artıq yük. Rədd edildi.
   kalkulyatoru (core + testlər) → əmək haqqı UI (sadə + ətraflı) → qalan HR
   alətləri → Maliyyə alətləri. Tarixçə, ixrac, i18n əmək haqqı ilə birlikdə
   qurulur ki, sonrakı alətlər hazır infrastrukturdan istifadə etsin.
+- **Buraxılış** *(Claude-un qərarı)*: hər alət hazır və testləri keçəndə
+  ayrıca yayımlanır. Rəsmi mənbəyi tapılmayan alət buraxılışı saxlamır —
+  sadəcə siyahıdan çıxarılır və bu sənəddə qeyd olunur.
 
 ## 7. Builder-ə buraxılanlar
 

@@ -34,11 +34,11 @@ Rejim dəyişəndə daxil edilmiş məlumat qorunur. Seçilmiş rejim yadda saxl
    (gəlir vergisi, DSMF, işsizlikdən sığorta, icbari tibbi sığorta — işçi və
    işəgötürən payları). **Sektor seçimi** məcburidir: dövlət / neft-qaz /
    qeyri-neft-qaz özəl (qaydalar sektora görə fərqlənir).
-   - Ödəniş növləri v1: tam aylıq maaş və natamam ay (istehsalat təqvimi
-     ilə işlənmiş günlərə görə).
+   - Ödəniş növləri v1: tam aylıq maaş, natamam ay (istehsalat təqvimi
+     ilə işlənmiş günlərə görə), mükafat və iş vaxtından artıq iş
+     (Əmək Məcəlləsi üzrə artırılmış ödəniş).
    - Vergi güzəştləri (Vergi Məcəlləsi üzrə şəxsi güzəştlər: veteranlar,
      əlilliyi olanlar və s.) v1-dədir; ətraflı rejimdə seçilir.
-   - Mükafat və iş vaxtından artıq iş — sonra.
 2. Məzuniyyət haqqı
 3. Xəstəlik vərəqəsi (müavinət)
 4. İşdən çıxma kompensasiyası

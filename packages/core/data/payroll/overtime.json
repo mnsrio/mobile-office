@@ -1,0 +1,17 @@
+{
+  "id": "overtime",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": {
+        "minMultiplierPermille": 2000
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Əmək Məcəlləsi",
+        "url": "https://e-qanun.az/framework/46943",
+        "addedOn": "2026-12-12",
+        "article": "165.1"
+      }
+    }
+  ]
+}

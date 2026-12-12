@@ -1,0 +1,19 @@
+{
+  "id": "basic-exemption",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": {
+        "amount": 20000,
+        "maxMonthlyIncome": 250000,
+        "mainWorkplaceOnly": true
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Vergi Məcəlləsi",
+        "url": "https://e-qanun.az/framework/46948",
+        "addedOn": "2026-12-12",
+        "article": "102.1.6"
+      }
+    }
+  ]
+}

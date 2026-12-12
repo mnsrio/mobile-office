@@ -1,0 +1,44 @@
+{
+  "id": "unemployment",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": {
+        "public": {
+          "employee": [
+            {
+              "upTo": null,
+              "ratePermille": 5
+            }
+          ],
+          "employer": [
+            {
+              "upTo": null,
+              "ratePermille": 5
+            }
+          ]
+        },
+        "private": {
+          "employee": [
+            {
+              "upTo": null,
+              "ratePermille": 5
+            }
+          ],
+          "employer": [
+            {
+              "upTo": null,
+              "ratePermille": 5
+            }
+          ]
+        }
+      },
+      "source": {
+        "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatorunun hesablama qaydası",
+        "article": "İşsizlikdən sığorta haqqı (işçi və işəgötürən)",
+        "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+        "addedOn": "2026-12-12"
+      }
+    }
+  ]
+}

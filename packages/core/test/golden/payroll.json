@@ -1,0 +1,278 @@
+[
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "private",
+   "baseSalary": 150000
+  },
+  "expected": {
+   "net": 128750,
+   "employee": {
+    "income_tax": 3900,
+    "dsmf": 13600,
+    "unemployment": 750,
+    "health": 3000
+   },
+   "employer": {
+    "dsmf": 23900,
+    "unemployment": 750,
+    "health": 3000
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "public",
+   "baseSalary": 150000
+  },
+  "expected": {
+   "net": 123550,
+   "employee": {
+    "income_tax": 18200,
+    "dsmf": 4500,
+    "unemployment": 750,
+    "health": 3000
+   },
+   "employer": {
+    "dsmf": 33000,
+    "unemployment": 750,
+    "health": 3000
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "private",
+   "baseSalary": 250000
+  },
+  "expected": {
+   "net": 213250,
+   "employee": {
+    "income_tax": 6900,
+    "dsmf": 23600,
+    "unemployment": 1250,
+    "health": 5000
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "private",
+   "baseSalary": 250001
+  },
+  "expected": {
+   "net": 212651,
+   "employee": {
+    "income_tax": 7500,
+    "dsmf": 23600,
+    "unemployment": 1250,
+    "health": 5000
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "public",
+   "baseSalary": 300000
+  },
+  "expected": {
+   "net": 236000,
+   "employee": {
+    "income_tax": 47500,
+    "dsmf": 9000,
+    "unemployment": 1500,
+    "health": 6000
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "private",
+   "baseSalary": 1000000
+  },
+  "expected": {
+   "net": 797150,
+   "employee": {
+    "income_tax": 90500,
+    "dsmf": 98600,
+    "unemployment": 5000,
+    "health": 8750
+   },
+   "employer": {
+    "dsmf": 143400,
+    "unemployment": 5000,
+    "health": 8750
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "public",
+   "baseSalary": 1000000
+  },
+  "expected": {
+   "net": 725500,
+   "employee": {
+    "income_tax": 222500,
+    "dsmf": 30000,
+    "unemployment": 5000,
+    "health": 17000
+   },
+   "employer": {
+    "dsmf": 220000,
+    "unemployment": 5000,
+    "health": 17000
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "private",
+   "baseSalary": 15000
+  },
+  "expected": {
+   "net": 14175,
+   "employee": {
+    "income_tax": 0,
+    "dsmf": 450,
+    "unemployment": 75,
+    "health": 300
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "private",
+   "baseSalary": 100000,
+   "exemptionCodes": [
+    "102.2",
+    "102.5"
+   ]
+  },
+  "expected": {
+   "net": 87850,
+   "employee": {
+    "income_tax": 1050,
+    "dsmf": 8600,
+    "unemployment": 500,
+    "health": 2000
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "public",
+   "baseSalary": 100000,
+   "exemptionCodes": [
+    "102.1-1"
+   ]
+  },
+  "expected": {
+   "net": 94500,
+   "employee": {
+    "income_tax": 0,
+    "dsmf": 3000,
+    "unemployment": 500,
+    "health": 2000
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ },
+ {
+  "input": {
+   "date": "2026-12-12",
+   "sector": "private",
+   "baseSalary": 123456,
+   "unionFeePermille": 20
+  },
+  "expected": {
+   "net": 103851,
+   "employee": {
+    "income_tax": 3104,
+    "dsmf": 10946,
+    "unemployment": 617,
+    "health": 2469,
+    "union_fee": 2469
+   },
+   "employer": {
+    "dsmf": 19918,
+    "unemployment": 617,
+    "health": 2469
+   }
+  },
+  "source": {
+   "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatoru",
+   "article": "Əsas iş yeri üzrə hesablama, Gross → Nett",
+   "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+   "addedOn": "2026-12-12"
+  }
+ }
+]

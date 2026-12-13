@@ -1,0 +1,17 @@
+{
+  "id": "min-pension",
+  "versions": [
+    {
+      "effectiveFrom": "2025-02-01",
+      "value": {
+        "amount": 32000
+      },
+      "source": {
+        "law": "“Əmək pensiyaları haqqında” Azərbaycan Respublikasının Qanunu",
+        "article": "6-1",
+        "url": "https://e-qanun.az/framework/11566",
+        "addedOn": "2026-12-13"
+      }
+    }
+  ]
+}

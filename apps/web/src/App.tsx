@@ -3,10 +3,11 @@ import { useEffect, useState } from 'react'
 import { Layout } from '@/components/Layout'
 import { Calendar } from '@/pages/calendar/Calendar'
 import { Payroll } from '@/pages/payroll/Payroll'
+import { Sick } from '@/pages/sick/Sick'
 import { Vacation } from '@/pages/vacation/Vacation'
 import { PrefsProvider } from '@/state/prefs'
 
-const pages = { payroll: Payroll, vacation: Vacation, calendar: Calendar }
+const pages = { payroll: Payroll, vacation: Vacation, sick: Sick, calendar: Calendar }
 export type PageId = keyof typeof pages
 const fromHash = (): PageId => (window.location.hash.slice(2) in pages ? (window.location.hash.slice(2) as PageId) : 'payroll')
 

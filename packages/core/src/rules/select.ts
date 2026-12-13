@@ -1,9 +1,13 @@
 import type { Rule, RuleVersion } from './types'
 
 export class RuleNotInForceError extends Error {
-  constructor(public ruleId: string, public date: string) {
+  readonly ruleId: string
+  readonly date: string
+  constructor(ruleId: string, date: string) {
     super(`"${ruleId}" qaydası ${date} tarixində qüvvədə deyil (və ya yüklənməyib)`)
     this.name = 'RuleNotInForceError'
+    this.ruleId = ruleId
+    this.date = date
   }
 }
 

@@ -42,3 +42,11 @@ describe('applyBrackets', () => {
     expect(applyBrackets(5000, [])).toEqual({ amount: 0, parts: [] })
   })
 })
+
+describe('applyBrackets rounding', () => {
+  it('rounds the total once, not each part', () => {
+    // iki hissə: 150×3‰ = 0.45 qəpik hər biri → ayrıca yuvarlaqlaşdırılsa 0, cəmi 0.9 → 1
+    const b = [{ upTo: 150, ratePermille: 3 }, { upTo: null, ratePermille: 3 }]
+    expect(applyBrackets(300, b).amount).toBe(1)
+  })
+})

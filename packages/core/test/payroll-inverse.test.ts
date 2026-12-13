@@ -44,3 +44,17 @@ describe('grossFromNet', () => {
     expect(() => grossFromNet(-1, { date: '2026-06-15', sector: 'public' })).toThrow(RangeError)
   })
 })
+
+describe('grossFromNet — natamam ay və əlçatmaz hədəf', () => {
+  const part = { date: '2026-06-15', sector: 'private' as const, workedDays: 1, normDays: 31 }
+  it('returns the minimal base salary even for a 1/31 month', () => {
+    for (let t = 360000; t <= 380000; t += 500) {
+      const r = grossFromNet(t, part)
+      expect(r.diff).toBeGreaterThanOrEqual(0)
+      expect(calculatePayroll({ ...part, baseSalary: r.baseSalary - 1 }).net, `target ${t}`).toBeLessThan(t)
+    }
+  })
+  it('explains an unreachable target (0 worked days)', () => {
+    expect(() => grossFromNet(100000, { ...part, workedDays: 0 })).toThrow(/çatmaq mümkün deyil/)
+  })
+})

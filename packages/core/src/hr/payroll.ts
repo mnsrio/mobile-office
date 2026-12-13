@@ -151,15 +151,21 @@ export function grossFromNet(
     }
     // Hər tutulma ayrıca yuvarlaqlaşdırıldığından net qəpik səviyyəsində bir neçə qəpik geri düşə bilir;
     // ikili axtarış sonrakı sərhədə düşə bilər, ona görə geriyə qısa pəncərə yoxlanılır.
-    // shortcut: 50 qəpiklik pəncərə 4 tutulmanın yuvarlaqlaşdırma sıçrayışlarını örtür; yeni tutulma növləri artarsa yenidən bax.
+    // Pəncərə gross-da ~50 qəpikdir; natamam ayda 1 qəpik gross üçün normDays/workedDays qəpik maaş lazımdır.
+    // shortcut: 50 qəpik gross 4 tutulmanın yuvarlaqlaşdırma sıçrayışlarını örtür; yeni tutulma növləri artarsa yenidən bax.
+    const window = 50 * Math.ceil((input.normDays ?? 1) / Math.max(1, input.workedDays ?? 1))
     let best = lo
-    for (let b = lo - 1; b >= Math.max(start, lo - 50); b--) if (ok(b)) best = b
+    for (let b = lo - 1; b >= Math.max(start, lo - window); b--) if (ok(b)) best = b
     return best
   }
 
   // Yuxarı sərhəd: net ok olana qədər ikiqat artır
   let hi = Math.max(100, targetNet * 2)
-  while (!ok(hi)) hi *= 2
+  while (!ok(hi)) {
+    // Net maaşdan asılı deyilsə (məs. işlənmiş gün 0), hədəfə heç vaxt çatılmır
+    if (hi > Number.MAX_SAFE_INTEGER / 1e6) fail('Bu net məbləğə çatmaq mümkün deyil')
+    hi *= 2
+  }
 
   // Həddin baseSalary-dəki yeri: gross <= maxMonthlyIncome olan ən böyük baseSalary
   const cliff = selectVersion(rules.basicExemption, input.date).value.maxMonthlyIncome

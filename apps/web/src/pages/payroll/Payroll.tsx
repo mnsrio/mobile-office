@@ -19,6 +19,12 @@ export function Payroll() {
   const id = useId()
   const outcome = compute(form, mode)
   const lang = i18n.language as Lang
+  const errs = outcome.kind === 'fieldErrors' ? outcome.errors : {}
+  /** Sahə xətası: aria atributları + mətn, sahənin altında. */
+  const err = (k: keyof PayrollForm) => ({
+    attrs: { 'aria-invalid': !!errs[k], 'aria-describedby': errs[k] ? `${id}-${k}-err` : undefined },
+    msg: errs[k] && <p id={`${id}-${k}-err`} className="text-sm text-destructive">{t(errs[k])}</p>,
+  })
   const [history, setHistory] = useState(listEntries)
 
   const current = (): HistoryEntry | null =>
@@ -41,7 +47,8 @@ export function Payroll() {
   const text = (k: keyof PayrollForm, label: string, inputMode: 'decimal' | 'numeric' = 'decimal') => (
     <div className="flex flex-col gap-1.5">
       <Label htmlFor={`${id}-${k}`}>{label}</Label>
-      <Input id={`${id}-${k}`} inputMode={inputMode} value={form[k] as string} onChange={(e) => set(k, e.target.value as never)} />
+      <Input id={`${id}-${k}`} inputMode={inputMode} value={form[k] as string} {...err(k).attrs} onChange={(e) => set(k, e.target.value as never)} />
+      {err(k).msg}
     </div>
   )
 
@@ -66,13 +73,10 @@ export function Payroll() {
             inputMode="decimal"
             autoComplete="off"
             value={form.amount}
-            aria-invalid={outcome.kind === 'amountError'}
-            aria-describedby={outcome.kind === 'amountError' ? `${id}-amount-err` : undefined}
+            {...err('amount').attrs}
             onChange={(e) => set('amount', e.target.value)}
           />
-          {outcome.kind === 'amountError' && (
-            <p id={`${id}-amount-err`} className="text-sm text-destructive">{t('errors.amount')}</p>
-          )}
+          {err('amount').msg}
         </div>
 
         <div className="flex flex-col gap-1.5">
@@ -87,7 +91,8 @@ export function Payroll() {
           <>
             <div className="flex flex-col gap-1.5">
               <Label htmlFor={`${id}-date`}>{t('payroll.date')}</Label>
-              <Input id={`${id}-date`} type="date" value={form.date} onChange={(e) => set('date', e.target.value)} />
+              <Input id={`${id}-date`} type="date" value={form.date} {...err('date').attrs} onChange={(e) => set('date', e.target.value)} />
+              {err('date').msg}
             </div>
             {text('bonus', t('payroll.bonus'))}
             {text('workedDays', t('payroll.workedDays'), 'numeric')}
@@ -100,8 +105,9 @@ export function Payroll() {
               <Checkbox checked={form.mainWorkplace} onCheckedChange={(v) => set('mainWorkplace', v)} />
               {t('payroll.mainWorkplace')}
             </label>
-            <fieldset className="flex flex-col gap-2 sm:col-span-2">
+            <fieldset className="flex flex-col gap-2 sm:col-span-2" {...err('exemptionCodes').attrs}>
               <legend className="mb-1.5 text-sm font-medium">{t('payroll.exemptions')}</legend>
+              {err('exemptionCodes').msg}
               {exemptionsFor(form.date).map((e) => (
                 <label key={e.code} className="flex items-start gap-2 text-sm">
                   <Checkbox
@@ -125,7 +131,6 @@ export function Payroll() {
       {outcome.kind === 'error' && (
         <p role="alert" className="text-sm text-destructive">
           {t(outcome.key)}
-          {outcome.detail && `: ${outcome.detail}`}
         </p>
       )}
       {outcome.kind === 'ok' && (

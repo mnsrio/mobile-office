@@ -53,7 +53,16 @@
   "errors": {
     "amount": "Məbləği düzgün yazın, məsələn 1 500,50",
     "ruleNotInForce": "Bu tarix üçün qaydalar yüklənməyib. Hazırda 2026-01-01-dən sonrakı tarixlər hesablanır.",
-    "invalid": "Daxil edilən məlumatı yoxlayın"
+    "invalid": "Daxil edilən məlumatı yoxlayın",
+    "dateRequired": "Tarixi seçin",
+    "days": "İşlənmiş günlər tam ədəd olmalı və norma günlərindən çox olmamalıdır",
+    "normDays": "Norma günlərini tam ədəd kimi yazın",
+    "hours": "Saatı düzgün yazın (ən çox 2 onluq rəqəm), məsələn 5,25",
+    "normHours": "Əlavə iş üçün aylıq norma saatını yazın",
+    "multiplier": "Əmsal ən azı 2 olmalıdır (ən çox 3 onluq rəqəm)",
+    "unionFee": "Həmkarlar haqqı 0–5% arası, ən çox 1 onluq rəqəm",
+    "exemptionMainOnly": "Güzəştlər yalnız əsas iş yerində tətbiq olunur",
+    "unreachable": "İşlənmiş gün 0 olduqda bu net məbləğə çatmaq mümkün deyil"
   },
   "history": {
     "title": "Tarixçə",

@@ -1,0 +1,56 @@
+{
+  "id": "dsmf",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": {
+        "public": {
+          "employee": [
+            {
+              "upTo": null,
+              "ratePermille": 30
+            }
+          ],
+          "employer": [
+            {
+              "upTo": null,
+              "ratePermille": 220
+            }
+          ]
+        },
+        "private": {
+          "employee": [
+            {
+              "upTo": 20000,
+              "ratePermille": 30
+            },
+            {
+              "upTo": null,
+              "ratePermille": 100
+            }
+          ],
+          "employer": [
+            {
+              "upTo": 20000,
+              "ratePermille": 220
+            },
+            {
+              "upTo": 800000,
+              "ratePermille": 150
+            },
+            {
+              "upTo": null,
+              "ratePermille": 110
+            }
+          ]
+        }
+      },
+      "source": {
+        "law": "Dövlət Vergi Xidməti — rəsmi vergi kalkulyatorunun hesablama qaydası",
+        "article": "Məcburi dövlət sosial sığorta haqqı (işçi və işəgötürən)",
+        "url": "https://www.taxes.gov.az/az/page/muzdlu-isciler-ucun",
+        "addedOn": "2026-12-12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "income-tax",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": {
+        "public": {
+          "employee": [
+            {
+              "upTo": 250000,
+              "ratePermille": 140
+            },
+            {
+              "upTo": null,
+              "ratePermille": 250
+            }
+          ],
+          "employer": []
+        },
+        "private": {
+          "employee": [
+            {
+              "upTo": 250000,
+              "ratePermille": 30
+            },
+            {
+              "upTo": 800000,
+              "ratePermille": 100
+            },
+            {
+              "upTo": null,
+              "ratePermille": 140
+            }
+          ],
+          "employer": []
+        }
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Vergi Məcəlləsi",
+        "url": "https://e-qanun.az/framework/46948",
+        "addedOn": "2026-12-12",
+        "article": "101.1 (dövlət və neft-qaz), 101.1-1.1 (qeyri-dövlət, qeyri-neft-qaz)"
+      },
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "effectiveFrom": "2027-01-01",
+      "value": {
+        "public": {
+          "employee": [
+            {
+              "upTo": 250000,
+              "ratePermille": 140
+            },
+            {
+              "upTo": null,
+              "ratePermille": 250
+            }
+          ],
+          "employer": []
+        },
+        "private": {
+          "employee": [
+            {
+              "upTo": 250000,
+              "ratePermille": 50
+            },
+            {
+              "upTo": 800000,
+              "ratePermille": 100
+            },
+            {
+              "upTo": null,
+              "ratePermille": 140
+            }
+          ],
+          "employer": []
+        }
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Vergi Məcəlləsi",
+        "url": "https://e-qanun.az/framework/46948",
+        "addedOn": "2026-12-12",
+        "article": "101.1 (dövlət və neft-qaz), 101.1-1.2 (qeyri-dövlət, qeyri-neft-qaz)"
+      },
+      "effectiveTo": "2027-12-31"
+    },
+    {
+      "effectiveFrom": "2028-01-01",
+      "value": {
+        "public": {
+          "employee": [
+            {
+              "upTo": 250000,
+              "ratePermille": 140
+            },
+            {
+              "upTo": null,
+              "ratePermille": 250
+            }
+          ],
+          "employer": []
+        },
+        "private": {
+          "employee": [
+            {
+              "upTo": 250000,
+              "ratePermille": 70
+            },
+            {
+              "upTo": 800000,
+              "ratePermille": 100
+            },
+            {
+              "upTo": null,
+              "ratePermille": 140
+            }
+          ],
+          "employer": []
+        }
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Vergi Məcəlləsi",
+        "url": "https://e-qanun.az/framework/46948",
+        "addedOn": "2026-12-12",
+        "article": "101.1 (dövlət və neft-qaz), 101.1-1.3 (qeyri-dövlət, qeyri-neft-qaz)"
+      }
+    }
+  ]
+}

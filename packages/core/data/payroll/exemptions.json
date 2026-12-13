@@ -1,0 +1,61 @@
+{
+  "id": "exemptions",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": [
+        {
+          "code": "102.1-1",
+          "monthlyReduction": 80000,
+          "combinable": false,
+          "label": {
+            "az": "Şəhid statusu almış şəxslərin valideynləri, dul arvadları (ərləri) və övladları",
+            "ru": "Родители, вдовы (вдовцы) и дети лиц, получивших статус шехида"
+          }
+        },
+        {
+          "code": "102.2",
+          "monthlyReduction": 40000,
+          "combinable": false,
+          "label": {
+            "az": "Qəhrəmanlar, müharibə veteranları, müharibə ilə əlaqədar I və II qrup əlilliyi olanlar və digər 102.2-də sadalananlar",
+            "ru": "Герои, ветераны войны, лица с инвалидностью I и II группы в связи с войной и другие, перечисленные в 102.2"
+          }
+        },
+        {
+          "code": "102.3",
+          "monthlyReduction": 20000,
+          "combinable": false,
+          "label": {
+            "az": "Orqanizmin funksiyalarının 61-100% pozulmasına görə əlilliyi olanlar, əlilliyi olan uşaqlar və onlara baxanlar (102.3)",
+            "ru": "Лица с инвалидностью при нарушении функций организма на 61-100%, дети с инвалидностью и ухаживающие за ними (102.3)"
+          }
+        },
+        {
+          "code": "102.4",
+          "monthlyReduction": 10000,
+          "combinable": false,
+          "label": {
+            "az": "Həlak olmuş döyüşçülərin valideynləri, məcburi köçkünlər və digər 102.4-də sadalananlar",
+            "ru": "Родители погибших военнослужащих, вынужденные переселенцы и другие, перечисленные в 102.4"
+          }
+        },
+        {
+          "code": "102.5",
+          "monthlyReduction": 5000,
+          "combinable": true,
+          "label": {
+            "az": "Himayəsində azı üç nəfər olan ər və ya arvaddan biri",
+            "ru": "Один из супругов, на иждивении которого не менее трёх человек"
+          }
+        }
+      ],
+      "source": {
+        "law": "Azərbaycan Respublikasının Vergi Məcəlləsi",
+        "url": "https://e-qanun.az/framework/46948",
+        "addedOn": "2026-12-12",
+        "article": "102.1-1, 102.2, 102.3, 102.4, 102.5, 102.7, 102.8"
+      }
+    }
+  ]
+}

@@ -1,0 +1,798 @@
+{
+  "id": "employment-contract",
+  "title": {
+    "az": "Əmək müqaviləsi (kontraktı)",
+    "ru": "Трудовой договор (контракт)"
+  },
+  "docTitle": "ƏMƏK MÜQAVİLƏSİ (KONTRAKTI)",
+  "source": {
+    "law": "Azərbaycan Respublikasının Əmək Məcəlləsi",
+    "article": "1-ci əlavə: Əmək müqaviləsinin (kontraktın) nümunəvi forması; maddə 43",
+    "url": "https://e-qanun.az/framework/46943",
+    "addedOn": "2026-12-13"
+  },
+  "fields": [
+    {
+      "key": "employer",
+      "type": "textarea",
+      "label": {
+        "az": "İşəgötürən (adı, təmsilçinin vəzifəsi və adı, VÖEN, ünvan)",
+        "ru": "Работодатель (название, представитель, VÖEN, адрес)"
+      }
+    },
+    {
+      "key": "employee",
+      "type": "text",
+      "label": {
+        "az": "İşçi (soyadı, adı, atasının adı, FİN)",
+        "ru": "Работник (ФИО, FİN)"
+      }
+    },
+    {
+      "key": "employeeSsn",
+      "type": "text",
+      "label": {
+        "az": "İşçinin SSN-i",
+        "ru": "SSN работника"
+      }
+    },
+    {
+      "key": "contractDate",
+      "type": "date",
+      "label": {
+        "az": "Müqavilənin bağlandığı tarix",
+        "ru": "Дата заключения"
+      }
+    },
+    {
+      "key": "position",
+      "type": "textarea",
+      "label": {
+        "az": "İş yeri, ünvan, əsas/əlavə iş yeri, vəzifə",
+        "ru": "Место работы, адрес, основное/дополнительное, должность"
+      }
+    },
+    {
+      "key": "indefinite",
+      "type": "text",
+      "label": {
+        "az": "Müddətsizdir? (hə, yox)",
+        "ru": "Бессрочный? (hə, yox)"
+      }
+    },
+    {
+      "key": "probation",
+      "type": "text",
+      "label": {
+        "az": "Sınaq müddəti (həftə/ay)",
+        "ru": "Испытательный срок (недель/месяцев)"
+      }
+    },
+    {
+      "key": "startDate",
+      "type": "date",
+      "label": {
+        "az": "İşə başlama tarixi",
+        "ru": "Дата начала работы"
+      }
+    },
+    {
+      "key": "functions",
+      "type": "textarea",
+      "label": {
+        "az": "Əmək funksiyası (hər biri ayrı sətirdə)",
+        "ru": "Трудовые функции (каждая с новой строки)"
+      }
+    },
+    {
+      "key": "salary",
+      "type": "text",
+      "label": {
+        "az": "Aylıq əmək haqqı (₼)",
+        "ru": "Месячная зарплата (₼)"
+      }
+    },
+    {
+      "key": "baseSalary",
+      "type": "text",
+      "label": {
+        "az": "Vəzifə maaşı (₼)",
+        "ru": "Должностной оклад (₼)"
+      }
+    },
+    {
+      "key": "workStart",
+      "type": "text",
+      "label": {
+        "az": "İşin başlanması (saat)",
+        "ru": "Начало работы (час)"
+      }
+    },
+    {
+      "key": "workEnd",
+      "type": "text",
+      "label": {
+        "az": "İşin qurtarması (saat)",
+        "ru": "Конец работы (час)"
+      }
+    },
+    {
+      "key": "lunchStart",
+      "type": "text",
+      "label": {
+        "az": "Nahar fasiləsi: başlanğıc",
+        "ru": "Обед: начало"
+      }
+    },
+    {
+      "key": "lunchEnd",
+      "type": "text",
+      "label": {
+        "az": "Nahar fasiləsi: son",
+        "ru": "Обед: конец"
+      }
+    },
+    {
+      "key": "restDays",
+      "type": "text",
+      "label": {
+        "az": "İstirahət günləri",
+        "ru": "Выходные дни"
+      }
+    },
+    {
+      "key": "workYear",
+      "type": "text",
+      "label": {
+        "az": "Birinci iş ili (başlanır – bitir)",
+        "ru": "Первый рабочий год (начало – конец)"
+      }
+    },
+    {
+      "key": "baseLeave",
+      "type": "text",
+      "label": {
+        "az": "Əsas məzuniyyət (təqvim günü)",
+        "ru": "Основной отпуск (календарных дней)"
+      }
+    },
+    {
+      "key": "seniorityLeave",
+      "type": "text",
+      "label": {
+        "az": "Staja görə əlavə məzuniyyət (gün)",
+        "ru": "Доп. отпуск за стаж (дней)"
+      }
+    },
+    {
+      "key": "totalLeave",
+      "type": "text",
+      "label": {
+        "az": "Ümumi məzuniyyət (gün)",
+        "ru": "Общий отпуск (дней)"
+      }
+    },
+    {
+      "key": "employerDetails",
+      "type": "textarea",
+      "label": {
+        "az": "İşəgötürənin imza bloku (vəzifə, ad, bank, hesab, hüquqi ünvan)",
+        "ru": "Реквизиты работодателя для подписи"
+      }
+    },
+    {
+      "key": "employeeAddress",
+      "type": "textarea",
+      "label": {
+        "az": "İşçinin adı və ünvanı",
+        "ru": "Имя и адрес работника"
+      }
+    }
+  ],
+  "body": [
+    {
+      "s": "h",
+      "t": "§1. Əmək müqaviləsini (kontraktı) bağlayan tərəflər haqqında məlumatlar"
+    },
+    {
+      "s": "p",
+      "t": "1.1. Bu Əmək müqaviləsi (kontraktı) (bundan sonra – əmək müqaviləsi) İşəgötürən {{employer}}"
+    },
+    {
+      "s": "hint",
+      "t": "(işəgötürən dövlət və ya bələdiyyə orqanı (qurumu), hüquqi şəxs və ya xarici hüquqi şəxsin filialı, nümayəndəliyi olduqda adı, işəgötürən funksiyasını həyata keçirən vəzifəli şəxsin vəzifəsi, soyadı, adı və atasının adı, vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN-i), faktiki fəaliyyət göstərdiyi ünvanı, işəgötürən fiziki şəxs olduqda soyadı, adı və atasının adı, vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN-i), faktiki fəaliyyət göstərdiyi ünvanı, fərdi identifikasiya nömrəsi (FİN-i)"
+    },
+    {
+      "s": "p",
+      "t": "ilə"
+    },
+    {
+      "s": "p",
+      "t": "İşçi {{employee}}"
+    },
+    {
+      "s": "hint",
+      "t": "(soyadı, adı, atasının adı, fərdi identifikasiya nömrəsi (FİN-i) və"
+    },
+    {
+      "s": "p",
+      "t": "{{employeeSsn}}"
+    },
+    {
+      "s": "hint",
+      "t": "(sosial sığorta nömrəsi (SSN-i), əmək müqaviləsi elektron sənəd formasında bağlanılan işçilər, bu Məcəllənin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda ilk dəfə əmək fəaliyyətinə başlayan işçilər, “Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq barələrində məlumatların məxfiləşdirilməsi nəzərdə tutulan şəxslər istisna olmaqla)"
+    },
+    {
+      "s": "p",
+      "t": "arasında {{contractDate}} tarixində Azərbaycan Respublikasının Əmək Məcəlləsinə (bundan sonra – Əmək Məcəlləsi) uyğun olaraq bağlanılmışdır."
+    },
+    {
+      "s": "p",
+      "t": "1.2. İşçi {{position}}"
+    },
+    {
+      "s": "hint",
+      "t": "(iş yerinin adı, faktiki fəaliyyət göstərdiyi ünvan, onun əsas iş yeri və ya əlavə iş yeri olması barədə qeyd, vəzifənin, peşənin adı)"
+    },
+    {
+      "s": "p",
+      "t": "vəzifəsinə (peşəsinə), işə qəbul (təyin) edilir."
+    },
+    {
+      "s": "p",
+      "t": "1.3. Bu Əmək müqaviləsi hüquqi qüvvəyə minən gündən yaranmış əmək münasibətləri, tərəflərin hüquqları, vəzifələri və məsuliyyəti Əmək Məcəlləsi ilə müəyyən edilmiş qaydalarla və prinsiplərlə tənzimlənir."
+    },
+    {
+      "s": "h",
+      "t": "§2. Əmək müqaviləsinin müddəti"
+    },
+    {
+      "s": "p",
+      "t": "2.1. Bu Əmək müqaviləsi müddətsiz bağlanmışdır. {{indefinite}}"
+    },
+    {
+      "s": "hint",
+      "t": "(hə, yox)"
+    },
+    {
+      "s": "p",
+      "t": "2.2. İşin birinci {{probation}} həftəsi (ayı) sınaq müddəti hesab edilir. Sınaq müddəti ərzində tərəflərdən biri digərini __________ gün əvvəl xəbərdarlıq etməklə Əmək müqaviləsini birtərəfli qaydada poza bilər."
+    },
+    {
+      "s": "p",
+      "t": "2.3. Bu Əmək müqaviləsi ________________________________səbəbə görə “____“ _____________ il tarixindən “____“ ______________il tarixinədək “____“ “__________________“ ______________il (ay) müddətinə bağlanmışdır."
+    },
+    {
+      "s": "p",
+      "t": "2.4. İşçi {{startDate}} tarixindən, həmin tarixədək müqavilə imzalanmadıqda isə imzalandığı gündən işə başlayır."
+    },
+    {
+      "s": "h",
+      "t": "§3. İşçinin əmək funksiyası"
+    },
+    {
+      "s": "p",
+      "t": "3.1. İşçi aşağıdakı əmək funksiyasının icrasını öhdəsinə götürür:"
+    },
+    {
+      "s": "p",
+      "t": "{{functions}}"
+    },
+    {
+      "s": "hint",
+      "t": "(əmək funksiyası tam təfsilatı ilə sadalanmalıdır)"
+    },
+    {
+      "s": "p",
+      "t": "3.2. Bu əmək funksiyasından hər hansı birinin və ya bir neçəsinin dəyişdirilməsinə, habelə onlara əlavə funksiyanın daxil edilməsinə yalnız tərəflərin razılığı ilə yol verilir."
+    },
+    {
+      "s": "p",
+      "t": "3.3. İşçi Əmək Məcəlləsinin 10-cu maddəsi ilə müəyyən edilmiş əsas vəzifələrinin və bu əmək funksiyasının vaxtında, keyfiyyətlə yerinə yetirilməsinə əməl etməlidir."
+    },
+    {
+      "s": "p",
+      "t": "3.4. İşçi əmək funksiyasının icrası zamanı işəgötürənin istehsal fəaliyyəti ilə bağlı özünün ixtiraları, səmərələşdirici təklifləri barədə dərhal ona məlumat verməlidir. İşəgötürən öz növbəsində həmin ixtiraların, işçinin müəlliflik hüququnun və mülkiyyətçinin mənafeyinin qorunması üçün konkret tədbirlər görməlidir."
+    },
+    {
+      "s": "h",
+      "t": "§4. Əmək şəraitinin şərtləri"
+    },
+    {
+      "s": "p",
+      "t": "İşəgötürən aşağıdakı əmək şəraiti yaradılmasını və onun şərtlərinin təmin olunmasını öhdəsinə götürür:"
+    },
+    {
+      "s": "sh",
+      "t": "Əmək haqqı üzrə"
+    },
+    {
+      "s": "p",
+      "t": "4.1. İşçiyə hər ay {{salary}} məbləğdə əmək haqqı ödənilir;"
+    },
+    {
+      "s": "p",
+      "t": "4.2. Əmək haqqı:"
+    },
+    {
+      "s": "p",
+      "t": "- {{baseSalary}} manat məbləğində tarif haqqından (vəzifə maaşından);"
+    },
+    {
+      "s": "p",
+      "t": "- tarif haqqına (vəzifə maaşına) ____________________ faizi miqdarda əlavədən ibarətdir;"
+    },
+    {
+      "s": "p",
+      "t": "4.3. İşçiyə ______________ məbləğdə __________________________ mükafat verilir;"
+    },
+    {
+      "s": "hint",
+      "t": "(aylıq, rüblük, illik)"
+    },
+    {
+      "s": "p",
+      "t": "4.4. İşçi əmək funksiyasını əmək _______________________________"
+    },
+    {
+      "s": "hint",
+      "t": "(zərərli, ağır, yeraltı və s.)"
+    },
+    {
+      "s": "p",
+      "t": "şəraitli iş yerində icra etdiyi üçün onun əmək haqqına ______________ məbləğdə əlavə müəyyən edilir;"
+    },
+    {
+      "s": "p",
+      "t": "4.5. İşçiyə iş vaxtından artıq vaxtda, istirahət, səsvermə, ümumxalq hüzn günü və iş günü hesab edilməyən bayram günlərində işlədikdə _____________ məbləğdə və ya _____________ qayda ilə hesablanmış Əmək Məcəlləsində nəzərdə tutulandan artıq əlavə əmək haqqı verilir;"
+    },
+    {
+      "s": "p",
+      "t": "4.6. Əmək haqqı:"
+    },
+    {
+      "s": "p",
+      "t": "- həftədə bir dəfə ____________________________________"
+    },
+    {
+      "s": "hint",
+      "t": "(həftənin günü)"
+    },
+    {
+      "s": "p",
+      "t": "- ayda iki dəfə ____________________________________________"
+    },
+    {
+      "s": "hint",
+      "t": "(ayın maaş verilən günləri)"
+    },
+    {
+      "s": "p",
+      "t": "- ayda bir dəfə ______________________________________ ödənilir;"
+    },
+    {
+      "s": "hint",
+      "t": "(ayın günü)"
+    },
+    {
+      "s": "p",
+      "t": "- əmək haqqı və digər ödənclər işçinin __________________________________________"
+    },
+    {
+      "s": "hint",
+      "t": "(bankın adı)"
+    },
+    {
+      "s": "p",
+      "t": "bankdakı hesabına köçürülür;"
+    },
+    {
+      "s": "p",
+      "t": "4.7. Tərəflərin əmək haqqının ödənilməsi barədə razılığa gəldikləri digər şərtlər:"
+    },
+    {
+      "s": "p",
+      "t": "_____________________________________________________________________________"
+    },
+    {
+      "s": "p",
+      "t": "4.8. Əmək haqqından yalnız qanunvericiliklə müəyyən edilmiş hallarda və qaydada tutulmalara yol verilir. Həmin tutulmalar haqqında işçi qabaqcadan məlumatlandırılır."
+    },
+    {
+      "s": "sh",
+      "t": "Əməyin mühafizəsi üzrə"
+    },
+    {
+      "s": "p",
+      "t": "4.9. İşçinin sağlamlığının, əməyinin mühafizəsinin təmin olunması üçün sanitariya və gigiyena normalarına cavab verən iş yeri və iş şəraiti yaradılır;"
+    },
+    {
+      "s": "p",
+      "t": "4.10. İşçi _______________ xüsusi mühafizə vasitələri ilə təmin edilir;"
+    },
+    {
+      "s": "p",
+      "t": "4.11. İşçi zərərli amillərindən sağlamlığının mühafizəsi üçün xüsusi _______________ qida məhsulları ilə təmin edilir;"
+    },
+    {
+      "s": "p",
+      "t": "4.12. İşçi əməyin mühafizəsi normaları ilə _______________ bir dəfədən az olmayaraq təlimatlandırılır;"
+    },
+    {
+      "s": "p",
+      "t": "4.13. İşçi özünün və iş yoldaşlarının həyatının və sağlamlığının qorunması üçün müəyyən edilmiş əməyin mühafizəsi qaydalarına və normalarına əməl etməyə borcludur;"
+    },
+    {
+      "s": "p",
+      "t": "4.14. İşəgötürən işçini istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığortalamalıdır."
+    },
+    {
+      "s": "p",
+      "t": "İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində işçinin həyatına və sağlamlığına dəyən zərərlə bağlı onun peşə əmək qabiliyyətinin itirilməsinə və ya ölümünə görə qanunvericiliklə müəyyən olunmuş qaydada və məbləğdə sığorta ödənişi verilir;"
+    },
+    {
+      "s": "p",
+      "t": "4.15. İşəgötürənin təqsiri üzündən əməyin mühafizəsi normaları və qaydaları pozulduğuna görə işçi həlak olarsa, onun himayəsində olan şəxslər qarşısında işəgötürən qanunvericilikdə nəzərdə tutulan qaydada maddi məsuliyyət daşıyır;"
+    },
+    {
+      "s": "sh",
+      "t": "İş və istirahət vaxtı üzrə"
+    },
+    {
+      "s": "p",
+      "t": "4.16. İşçi gündə 8 saatdan, həftə ərzində isə 40 saatdan çox olmayaraq işləyir;"
+    },
+    {
+      "s": "p",
+      "t": "4.17. İş saat {{workStart}} başlanır, saat {{workEnd}} qurtarır;"
+    },
+    {
+      "s": "p",
+      "t": "4.18. Nahar vaxtı saat {{lunchStart}} - dan saat {{lunchEnd}} - dəkdir;"
+    },
+    {
+      "s": "p",
+      "t": "4.19. İşçi hər gün _____________ saat natamam iş günü işləyir;"
+    },
+    {
+      "s": "p",
+      "t": "4.20. İşçi həftədə __________ gün natamam iş həftəsi ilə işləyir;"
+    },
+    {
+      "s": "p",
+      "t": "4.21. İş __________ növbəlidir:"
+    },
+    {
+      "s": "p",
+      "t": "- Birinci növbə saat __________ başlanır və saat __________ qurtarır;"
+    },
+    {
+      "s": "p",
+      "t": "- İkinci növbə saat __________ başlanır və saat __________ qurtarır;"
+    },
+    {
+      "s": "p",
+      "t": "- Üçüncü növbə saat __________ başlanır və saat __________ qurtarır;"
+    },
+    {
+      "s": "p",
+      "t": "4.22. İşə gəlib getməsi üçün nəqliyyatla təmin edilir ________________ ;"
+    },
+    {
+      "s": "hint",
+      "t": "(hə, yox)"
+    },
+    {
+      "s": "p",
+      "t": "4.23. İstirahət günləri hər həftənin {{restDays}} günləridir;"
+    },
+    {
+      "s": "p",
+      "t": "4.24. İşçiyə iş vaxtından artıq işlərin yerinə yetirilməsinə görə qanunvericilikdə nəzərdə tutulan məbləğdən __________ artıq məbləğdə haqq ödənilir;"
+    },
+    {
+      "s": "p",
+      "t": "4.25. İşçi iş vaxtından kənar vaxtda və ya işəgötürənin razılığı ilə iş vaxtı ərzində işəgötürənlə rəqabətdə olmayan müəssisədə əlavə iş yerində əvəzçilik üzrə işləyə bilər."
+    },
+    {
+      "s": "sh",
+      "t": "Məzuniyyət üzrə"
+    },
+    {
+      "s": "p",
+      "t": "4.26. İşçinin iş ilini {{workYear}}"
+    },
+    {
+      "s": "hint",
+      "t": "(birinci iş ili başlanan və bitən gün, ay və il)"
+    },
+    {
+      "s": "p",
+      "t": "aylardan ibarət dövr əhatə edir və ona hər növbəti iş ili üçün müddəti Əmək Məcəlləsi ilə müəyyən edilmiş əmək məzuniyyəti verilir."
+    },
+    {
+      "s": "p",
+      "t": "4.27. Əsas məzuniyyətinin müddəti {{baseLeave}} təqvim günüdür;"
+    },
+    {
+      "s": "p",
+      "t": "4.28. Əlavə məzuniyyət müddəti:"
+    },
+    {
+      "s": "p",
+      "t": "- əmək stajına görə {{seniorityLeave}} təqvim günü;"
+    },
+    {
+      "s": "p",
+      "t": "- əmək şəraitinin xarakterinə görə __________ təqvim günü;"
+    },
+    {
+      "s": "p",
+      "t": "- 14 yaşadək ikidən çox uşağı olan qadına __________ təqvim günü;"
+    },
+    {
+      "s": "p",
+      "t": "- kollektiv müqavilə (saziş) üzrə __________ təqvim günü;"
+    },
+    {
+      "s": "p",
+      "t": "4.29. Əmək məzuniyyətinin ümumi müddəti {{totalLeave}} təqvim günü;"
+    },
+    {
+      "s": "p",
+      "t": "4.30. Əmək məzuniyyətinə çıxarkən:"
+    },
+    {
+      "s": "p",
+      "t": "- __________ məbləğdə sosial-məişət müavinəti verilir;"
+    },
+    {
+      "s": "p",
+      "t": "- bundan savayı sanatoriya-kurort müalicəsi, turizm səfərlərinə getməsi, məzuniyyətin daha mənalı keçirilməsi üçün ____________________ tədbirlər görülür."
+    },
+    {
+      "s": "hint",
+      "t": "(konkret tədbir və ya pul ödənci)"
+    },
+    {
+      "s": "p",
+      "t": "4.31. Təhsil almaqla əlaqədar ödənişli məzuniyyətlər Əmək Məcəlləsində nəzərdə tutulan müddətdə verilir və işəgötürən bununla yanaşı işçinin təhsilini artırmaq üçün zəruri tədbirləri görməyi öhdəsinə götürür."
+    },
+    {
+      "s": "p",
+      "t": "4.32. Ödənişsiz məzuniyyətdən Əmək Məcəlləsi ilə müəyyən edilmiş hallarda, habelə işəgötürənlə razılıq əsasında istifadə edilir."
+    },
+    {
+      "s": "sh",
+      "t": "Bədən tərbiyəsi və idman üzrə"
+    },
+    {
+      "s": "p",
+      "t": "4.33. İşçiyə bədən tərbiyəsi və idmanla, o cümlədən iş rejimi şəraitində və işdən sonrakı reabilitasiya və peşəkar-tətbiqi məşqlərlə, idman-sağlamlıq turizmi ilə məşğul ola bilməsi üçün şərait yaradılır."
+    },
+    {
+      "s": "p",
+      "t": "4.34. İşçinin bədən tərbiyəsi və idman şəraiti məsələləri üzrə şərtlər: ____________________________________________________________________________"
+    },
+    {
+      "s": "p",
+      "t": "Tərəflərin müəyyən etdiyi, habelə kollektiv müqavilədə (sazişdə) nəzərdə tutulan digər əlavə şərtlər"
+    },
+    {
+      "s": "p",
+      "t": "4.35. _________________________________________________________________ ;"
+    },
+    {
+      "s": "p",
+      "t": "4.36. _________________________________________________________________ ;"
+    },
+    {
+      "s": "p",
+      "t": "4.37. __________________________________________________________________;"
+    },
+    {
+      "s": "hint",
+      "t": "(bütün əlavə şərtlər təfsilatı ilə sadalanmalıdır)."
+    },
+    {
+      "s": "h",
+      "t": "§5. Birinin digərinə vurduğu ziyana görə tərəflərin qarşılıqlı maddi məsuliyyəti"
+    },
+    {
+      "s": "p",
+      "t": "5.1. Bu Əmək müqaviləsinin tərəflərindən biri digərinin əmlakına, səhhətinə, maddi, istehsal, kommersiya maraqlarına, qanunla qorunan mənafelərinə ziyan vurarsa, digər tərəf qarşısında qanunvericiliklə müəyyən olunmuş qaydada maddi və mənəvi məsuliyyət daşıyır."
+    },
+    {
+      "s": "p",
+      "t": "5.2. Tərəflər istehsal və icra riski istisna olmaqla biri digərinə ziyan vurarsa, dəyən zərəri könüllü şəkildə digər tərəfə ödəməyi öhdəsinə götürürlər. Əgər bir tərəf digər tərəfin hüquqlarını pozaraq qarşılıqlı şəkildə dəyən zərərin ödənilməsi razılığına gəlməzsə, ziyan dəyən tərəf məhkəmə qaydasında ziyanın ödənilməsini təmin etmək hüququna malikdir."
+    },
+    {
+      "s": "p",
+      "t": "5.3. Tərəflər məhkəməyə müraciət etmədən ziyan vurmadan əmələ gələn öhdəliklərinin özləri tərəfindən həllinə üstünlük verirlər."
+    },
+    {
+      "s": "h",
+      "t": "§6. Sosial müdafiə məsələləri"
+    },
+    {
+      "s": "p",
+      "t": "6.1. İşçinin məcburi dövlət sosial sığortası üçün qanunvericiliklə müəyyən olunmuş qaydada hər ay __________ məbləğdə sığorta haqqı ödənilir və işəgötürən tərəfindən o, __________ məbləğdə əlavə sığorta edilir;"
+    },
+    {
+      "s": "p",
+      "t": "6.2. İşçinin sosial müdafiə olunması, güzəşt və imtiyazları, məcburi dövlət sosial sığorta, işsizlikdən sığorta, icbari tibbi sığorta və istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta hüququ təmin edilir;"
+    },
+    {
+      "s": "p",
+      "t": "6.3. İşçiyə əmək qabiliyyətinin müvəqqəti itirilməsi ilə əlaqədar qanunvericiliklə müəyyən edilmiş qaydada və məbləğdə müavinət verilir."
+    },
+    {
+      "s": "h",
+      "t": "§7. Mülkiyyət münasibətlərinin tənzimlənməsi"
+    },
+    {
+      "s": "p",
+      "t": "7.1. İşçi iş vaxtı ərzində həm onun bilavasitə istifadəsinə verilən, həm də başqa istehsal vasitələrinin — maşın, mexanizm, avadanlıq, cihaz və alətlərin, qurğu, habelə işəgötürənin mülkiyyətində olan digər əmlakın qorunmasına cavabdehdir;"
+    },
+    {
+      "s": "p",
+      "t": "7.2. İşçinin müəssisənin mülkiyyətində __________ qədər payı var və işəgötürənlə mülkiyyət münasibətləri həmin paya mütənasib olaraq qanunvericiliklə müəyyən edilən qaydada tənzimlənir;"
+    },
+    {
+      "s": "p",
+      "t": "7.3. İşçi müəssisənin mülkiyyətindəki payına görə nizamnamə ilə müəyyən edilən __________ məbləğdə dividend almaq hüququna malikdir;"
+    },
+    {
+      "s": "p",
+      "t": "7.4. İşçi əmək funksiyasının icrası zamanı özünün aşağıdakı şəxsi əmlakından istifadə edir:"
+    },
+    {
+      "s": "p",
+      "t": "a) ____________________________________________________________________;"
+    },
+    {
+      "s": "p",
+      "t": "b) ____________________________________________________________________;"
+    },
+    {
+      "s": "p",
+      "t": "7.5. İşəgötürən işçinin əmlakının mühafizəsinə və aşınmasına görə əvəzinin ödənilməsinə cavabdehdir;"
+    },
+    {
+      "s": "p",
+      "t": "7.6. İşçi dövlət, kommersiya və (və ya) vergi sirrinin qorunmasına cavabdehdir və bu sirləri yaymağa görə qanunvericilikdə və bu Əmək müqaviləsində nəzərdə tutulan məsuliyyət daşıyır."
+    },
+    {
+      "s": "h",
+      "t": "§8. Əmək müqaviləsinə dəyişikliklər və əlavələr edilməsi barədə məlumatlar"
+    },
+    {
+      "s": "p",
+      "t": "8.1. Bu Əmək müqaviləsinə birtərəfli qaydada aparılmış dəyişikliklərin, əlavələrin, düzəlişlərin hüquqi qüvvəsi yoxdur."
+    },
+    {
+      "s": "p",
+      "t": "8.2. Bu Əmək müqaviləsinə aşağıdakı dəyişikliklər, əlavələr edilmişdir:"
+    },
+    {
+      "s": "p",
+      "t": "a) ;"
+    },
+    {
+      "s": "p",
+      "t": "b) ;"
+    },
+    {
+      "s": "p",
+      "t": "c) …(bütün dəyişikliklər və əlavələr təfsilatı ilə sadalanmalıdır)"
+    },
+    {
+      "s": "p",
+      "t": "8.3. Tərəfimizdən razılaşdırılmış dəyişikliklər və əlavələr imzalandığı tarixdən və ya _____ gündən gec olmayaraq qüvvəyə minir və bu Əmək müqaviləsinin tərkib hissəsini təşkil edir."
+    },
+    {
+      "s": "p",
+      "t": "İmzalar:"
+    },
+    {
+      "s": "p",
+      "t": "________________________________ İşəgötürən"
+    },
+    {
+      "s": "p",
+      "t": "________________________________ İşçi"
+    },
+    {
+      "s": "h",
+      "t": "§9. Əmək müqaviləsinə xitam verilməsi"
+    },
+    {
+      "s": "p",
+      "t": "9.1. Bu Əmək müqaviləsinə Əmək Məcəlləsinin 68, 69, 70, 73, 74 və 75-ci maddələrində nəzərdə tutulan əsaslarla və qaydalara ciddi əməl olunmaqla tərəflərin birinin təşəbbüsü ilə xitam verilə bilər;"
+    },
+    {
+      "s": "p",
+      "t": "9.2. İşəgötürən tərəfindən bu Əmək müqaviləsinə xitam verilərkən işçi qanunvericilikdə nəzərdə tutulan hallarda xəbərdar edilir;"
+    },
+    {
+      "s": "p",
+      "t": "9.3. İşçi tərəfindən bu əmək müqaviləsinə xitam verilməzdən əvvəl işəgötürən azı bir təqvim ayı qabaqcadan xəbərdar edilməlidir;"
+    },
+    {
+      "s": "p",
+      "t": "9.4. İşəgötürən tərəfindən zor işlədilərək, hədə-qorxu gələrək, yaxud hər hansı başqa üsulla işçinin iradəsinin əleyhinə bu Əmək müqaviləsinə xitam verməyə onun məcbur edilməsinə yol verilmir;"
+    },
+    {
+      "s": "p",
+      "t": "9.5. Əmək müqaviləsinə xitam verilməsi barədə tərəflərin müəyyən etdiyi hallar:"
+    },
+    {
+      "s": "p",
+      "t": "_______________________________________________________________________"
+    },
+    {
+      "s": "p",
+      "t": "_______________________________________________________________________"
+    },
+    {
+      "s": "h",
+      "t": "§10. Yekun qaydalar"
+    },
+    {
+      "s": "p",
+      "t": "10.1. Bu Əmək müqaviləsinin qüvvədə olduğu müddət ərzində tərəflər yaranan əmək mübahisələrinin həllinə qarşılıqlı anlaşma və razılıq yolu ilə biri digərinin hüquqlarını pozmadan nail olacaqlar. Tərəflər əmək mübahisələrinin həlli haqqında razılığa gəlmədikdə, mübahisənin məhkəmə qaydasında araşdırılması hüququndan istifadə edəcəklər."
+    },
+    {
+      "s": "p",
+      "t": "10.2. Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda bu əmək müqaviləsi iki nüsxədə tərtib edilib, onlardan biri işçidə, digəri isə işəgötürəndə saxlanılır."
+    },
+    {
+      "s": "p",
+      "t": "10.3. Tərəflər bu Əmək müqaviləsi üzrə öhdəliklərinin icrasını üçüncü şəxslərə həvalə edə bilməzlər."
+    },
+    {
+      "s": "p",
+      "t": "10.4. Tərəflər bu Əmək müqaviləsi ilə nəzərdə tutulmamış, habelə bilavasitə Əmək Məcəlləsi ilə müəyyən edilən hallar istisna olunmaqla üçüncü şəxslər qarşısında biri digərinin öhdəliklərinə görə cavabdehlik daşımırlar."
+    },
+    {
+      "s": "p",
+      "t": "10.5. Tərəflər bu Əmək müqaviləsinin şərtlərini, Əmək Məcəlləsi ilə müəyyən edilən vəzifələrini, habelə biri digərinin qanuni mənafelərini və hüquqlarını pozarsa, təqsirkar tərəfin məsuliyyətə cəlb edilməsini müvafiq dövlət orqanlarından, mülkiyyətçidən tələb etmək hüququna malikdirlər."
+    },
+    {
+      "s": "p",
+      "t": "10.6. Bu Əmək müqaviləsinin şərtlərini, bu şərtlərdən irəli gələn öhdəliklərimizi vicdanla yerinə yetirəcək, şəxsi, maddi, maliyyə, istehsal maraqlarımıza, habelə ictimai, birliklərdə və siyasi partiyalarda müstəqil iştirakımıza qarşılıqlı hörmət göstərəcəyik."
+    },
+    {
+      "s": "h",
+      "t": "§11. Tərəflərin imzaları və ünvanları:"
+    },
+    {
+      "s": "p",
+      "t": "11.1. İşəgötürənin vəzifəsi, adı, atasının adı və soyadı, habelə müştərisi olduğu bankın adı, hesablaşma hesablarının nömrələri, kodu, sahibkarlıq fəaliyyəti ilə məşğul olmağa hüquq verən xüsusi razılığın məlumatları göstərilməklə hüquqi ünvanı:"
+    },
+    {
+      "s": "p",
+      "t": "{{employerDetails}}"
+    },
+    {
+      "s": "p",
+      "t": "Möhürü İmzası:"
+    },
+    {
+      "s": "p",
+      "t": "11.2. İşçinin adı, atasının adı və soyadı göstərilməklə ünvanı:"
+    },
+    {
+      "s": "p",
+      "t": "{{employeeAddress}}"
+    },
+    {
+      "s": "p",
+      "t": "İmzası: Tarix:"
+    },
+    {
+      "s": "p",
+      "t": "Qeyd: Əmək Məcəlləsinin 43-cü maddəsində nəzərdə tutulan əmək müqaviləsinin məzmununa daxil olan şərtlər, məlumatlar həmin müqavilə tərtib edilərkən hökmən göstərilməlidir. Bu nümunədə göstərilən əlavə müddəaların, şərtlərin hər biri, konkret hallarda işəgötürən və işçi tərəfindən əmək müqaviləsi bağlanarkən razılaşdırılaraq tərtib edilir. Lakin bütün hallarda işəgötürən əmək müqaviləsinin məzmununu bu nümunədə göstərilən qaydada dolğun şəkildə tərtib etməyə borcludur. İşəgötürən bu nümunəyə tam uyğun olan əmək müqaviləsinin formalarını kifayət miqdarda nəşriyyat üsulu ilə hazırlanmasını təmin etməlidir. Əmək müqaviləsinin formasındakı boş yerlər əl ilə və ya makinada, kompüterdə səliqə ilə yazılmalıdır, məlumatların pozulmasına, qaralanmasına yol verilməməlidir."
+    }
+  ]
+}

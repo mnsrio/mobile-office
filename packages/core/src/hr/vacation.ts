@@ -1,4 +1,5 @@
 import { roundHalfUp } from '../money'
+import { monthCalendar } from './calendar'
 import { loadCalendarRule } from '../rules/calendar-data'
 import { loadLeaveRule } from '../rules/leave-data'
 import { selectVersion } from '../rules/select'
@@ -60,4 +61,15 @@ export function leaveEndDate(start: string, days: number, rule = loadCalendarRul
     else if (--left === 0) return { end: date, holidaysInside }
     d.setUTCDate(d.getUTCDate() + 1)
   }
+}
+
+/** Məzuniyyətin son günündən sonrakı ilk iş günü (ƏM 138.1: işə başlama tarixi). */
+export function leaveReturnDate(end: string): string {
+  const d = new Date(`${end}T00:00:00Z`)
+  for (let i = 0; i < 31; i++) {
+    d.setUTCDate(d.getUTCDate() + 1)
+    const day = monthCalendar(d.getUTCFullYear(), d.getUTCMonth() + 1).days[d.getUTCDate() - 1]!
+    if (day.kind === 'work' || day.kind === 'short') return day.date
+  }
+  throw new RangeError('İş günü tapılmadı')
 }

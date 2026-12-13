@@ -1,0 +1,153 @@
+{
+  "id": "hire-order",
+  "title": {
+    "az": "İşə qəbul əmri",
+    "ru": "Приказ о приёме на работу"
+  },
+  "source": {
+    "law": "Azərbaycan Respublikasının Əmək Məcəlləsi",
+    "article": "maddə 81.1 (əmrlə rəsmiləşdirmə ixtiyaridir), maddə 43",
+    "url": "https://e-qanun.az/framework/46943",
+    "addedOn": "2026-12-13"
+  },
+  "fields": [
+    {
+      "key": "employer",
+      "type": "textarea",
+      "label": {
+        "az": "İşəgötürən (adı, VÖEN, ünvan)",
+        "ru": "Работодатель (название, VÖEN, адрес)"
+      }
+    },
+    {
+      "key": "orderNo",
+      "type": "text",
+      "label": {
+        "az": "Əmrin nömrəsi",
+        "ru": "Номер приказа"
+      }
+    },
+    {
+      "key": "orderDate",
+      "type": "date",
+      "label": {
+        "az": "Əmrin tarixi",
+        "ru": "Дата приказа"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "az": "Şəhər",
+        "ru": "Город"
+      }
+    },
+    {
+      "key": "employee",
+      "type": "text",
+      "label": {
+        "az": "İşçinin adı, atasının adı, soyadı",
+        "ru": "ФИО работника"
+      }
+    },
+    {
+      "key": "position",
+      "type": "text",
+      "label": {
+        "az": "Vəzifə (peşə)",
+        "ru": "Должность (профессия)"
+      }
+    },
+    {
+      "key": "startDate",
+      "type": "date",
+      "label": {
+        "az": "İşə başlama tarixi",
+        "ru": "Дата начала работы"
+      }
+    },
+    {
+      "key": "salary",
+      "type": "text",
+      "label": {
+        "az": "Vəzifə maaşı (₼)",
+        "ru": "Должностной оклад (₼)"
+      }
+    },
+    {
+      "key": "contractDate",
+      "type": "date",
+      "label": {
+        "az": "Əmək müqaviləsinin tarixi",
+        "ru": "Дата трудового договора"
+      }
+    },
+    {
+      "key": "contractNo",
+      "type": "text",
+      "label": {
+        "az": "Əmək müqaviləsinin nömrəsi",
+        "ru": "Номер трудового договора"
+      }
+    },
+    {
+      "key": "signerPosition",
+      "type": "text",
+      "label": {
+        "az": "İmzalayan şəxsin vəzifəsi",
+        "ru": "Должность подписывающего"
+      }
+    },
+    {
+      "key": "signerName",
+      "type": "text",
+      "label": {
+        "az": "İmzalayan şəxsin adı, soyadı",
+        "ru": "Имя, фамилия подписывающего"
+      }
+    }
+  ],
+  "body": [
+    {
+      "s": "c",
+      "t": "{{employer}}"
+    },
+    {
+      "s": "h",
+      "t": "ƏMR № {{orderNo}}"
+    },
+    {
+      "s": "c",
+      "t": "{{city}}, {{orderDate}}"
+    },
+    {
+      "s": "h",
+      "t": "İşçinin işə qəbulu haqqında"
+    },
+    {
+      "s": "p",
+      "t": "Azərbaycan Respublikası Əmək Məcəlləsinin 81-ci maddəsinin 1-ci hissəsini rəhbər tutaraq ƏMR EDİRƏM:"
+    },
+    {
+      "s": "p",
+      "t": "1. {{employee}} {{startDate}} tarixindən {{position}} vəzifəsinə aylıq {{salary}} manat vəzifə maaşı ilə işə qəbul edilsin."
+    },
+    {
+      "s": "p",
+      "t": "2. Mühasibatlığa tapşırılsın ki, əmək haqqının ödənilməsini qanunvericiliyə uyğun təmin etsin."
+    },
+    {
+      "s": "p",
+      "t": "Əsas: {{contractDate}} tarixli № {{contractNo}} əmək müqaviləsi."
+    },
+    {
+      "s": "p",
+      "t": "{{signerPosition}} ____________ {{signerName}}"
+    },
+    {
+      "s": "p",
+      "t": "Əmrlə tanış oldum: ____________ {{employee}}   «____» ____________ 20___"
+    }
+  ]
+}

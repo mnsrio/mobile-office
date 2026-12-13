@@ -1,0 +1,235 @@
+{
+  "id": "dismissal-order",
+  "title": {
+    "az": "İşdən çıxma əmri",
+    "ru": "Приказ об увольнении"
+  },
+  "source": {
+    "law": "Azərbaycan Respublikasının Əmək Məcəlləsi",
+    "article": "maddə 84.1 (əmrin məzmunu), maddə 68–75",
+    "url": "https://e-qanun.az/framework/46943",
+    "addedOn": "2026-12-13"
+  },
+  "fields": [
+    {
+      "key": "employer",
+      "type": "textarea",
+      "label": {
+        "az": "İşəgötürən (adı, ünvanı)",
+        "ru": "Работодатель (название, адрес)"
+      }
+    },
+    {
+      "key": "orderNo",
+      "type": "text",
+      "label": {
+        "az": "Əmrin nömrəsi",
+        "ru": "Номер приказа"
+      }
+    },
+    {
+      "key": "orderDate",
+      "type": "date",
+      "label": {
+        "az": "Əmrin tarixi",
+        "ru": "Дата приказа"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "az": "Şəhər",
+        "ru": "Город"
+      }
+    },
+    {
+      "key": "employee",
+      "type": "text",
+      "label": {
+        "az": "İşçinin adı, atasının adı, soyadı",
+        "ru": "ФИО работника"
+      }
+    },
+    {
+      "key": "position",
+      "type": "text",
+      "label": {
+        "az": "Vəzifə (peşə)",
+        "ru": "Должность (профессия)"
+      }
+    },
+    {
+      "key": "basis",
+      "type": "text",
+      "label": {
+        "az": "Xitamın əsası",
+        "ru": "Основание прекращения"
+      }
+    },
+    {
+      "key": "basisArticle",
+      "type": "text",
+      "label": {
+        "az": "Əsasın maddəsi (məs. 70-ci maddəsinin «b» bəndini)",
+        "ru": "Статья основания (в вин. падеже, az)"
+      }
+    },
+    {
+      "key": "procedureArticle",
+      "type": "text",
+      "label": {
+        "az": "Xitam qaydasının maddəsi (məs. 77-ci maddəsini)",
+        "ru": "Статья о порядке (в вин. падеже, az)"
+      }
+    },
+    {
+      "key": "endDate",
+      "type": "date",
+      "label": {
+        "az": "Xitam tarixi",
+        "ru": "Дата прекращения"
+      }
+    },
+    {
+      "key": "documents",
+      "type": "textarea",
+      "label": {
+        "az": "Əsas olan rəsmi sənədlər",
+        "ru": "Документы-основания"
+      }
+    },
+    {
+      "key": "signerPosition",
+      "type": "text",
+      "label": {
+        "az": "İmzalayan şəxsin vəzifəsi",
+        "ru": "Должность подписывающего"
+      }
+    },
+    {
+      "key": "signerName",
+      "type": "text",
+      "label": {
+        "az": "İmzalayan şəxsin adı, soyadı",
+        "ru": "Имя, фамилия подписывающего"
+      }
+    }
+  ],
+  "body": [
+    {
+      "s": "c",
+      "t": "{{employer}}"
+    },
+    {
+      "s": "h",
+      "t": "ƏMR № {{orderNo}}"
+    },
+    {
+      "s": "c",
+      "t": "{{city}}, {{orderDate}}"
+    },
+    {
+      "s": "h",
+      "t": "Əmək müqaviləsinə xitam verilməsi haqqında"
+    },
+    {
+      "s": "p",
+      "t": "Azərbaycan Respublikası Əmək Məcəlləsinin {{basisArticle}} və {{procedureArticle}} rəhbər tutaraq ƏMR EDİRƏM:"
+    },
+    {
+      "s": "p",
+      "t": "1. {{position}} {{employee}} ilə bağlanmış əmək müqaviləsinə {{endDate}} tarixdən {{basis}} əsasında xitam verilsin."
+    },
+    {
+      "s": "p",
+      "t": "2. Mühasibatlığa tapşırılsın ki, işçi ilə qanunvericiliyə uyğun son haqq-hesab aparsın."
+    },
+    {
+      "s": "p",
+      "t": "Əsas: {{documents}}."
+    },
+    {
+      "s": "p",
+      "t": "{{signerPosition}} ____________ {{signerName}}"
+    },
+    {
+      "s": "p",
+      "t": "Əmrlə tanış oldum: ____________ {{employee}}   «____» ____________ 20___"
+    }
+  ],
+  "presets": [
+    {
+      "id": "own",
+      "label": {
+        "az": "İşçinin öz arzusu",
+        "ru": "По собственному желанию"
+      },
+      "values": {
+        "basis": "işçinin təşəbbüsü",
+        "basisArticle": "68-ci maddəsinin 2-ci hissəsinin «a» bəndini",
+        "procedureArticle": "69-cu maddəsini"
+      }
+    },
+    {
+      "id": "term",
+      "label": {
+        "az": "Müddətin qurtarması",
+        "ru": "Истечение срока"
+      },
+      "values": {
+        "basis": "əmək müqaviləsinin müddətinin qurtarması",
+        "basisArticle": "68-ci maddəsinin 2-ci hissəsinin «b» bəndini",
+        "procedureArticle": "73-cü maddəsini"
+      }
+    },
+    {
+      "id": "mutual",
+      "label": {
+        "az": "Tərəflərin qarşılıqlı razılığı",
+        "ru": "Соглашение сторон"
+      },
+      "values": {
+        "basis": "tərəflərin qarşılıqlı razılığı",
+        "basisArticle": "68-ci maddəsinin 2-ci hissəsinin «e» bəndini",
+        "procedureArticle": "75-ci maddəsinin 2-ci hissəsinin «a» bəndini"
+      }
+    },
+    {
+      "id": "redundancy",
+      "label": {
+        "az": "Ştatların ixtisarı",
+        "ru": "Сокращение штата"
+      },
+      "values": {
+        "basis": "işçilərin sayının və ya ştatlarının ixtisarı",
+        "basisArticle": "70-ci maddəsinin «b» bəndini",
+        "procedureArticle": "71-ci və 77-ci maddələrini"
+      }
+    },
+    {
+      "id": "liquidation",
+      "label": {
+        "az": "Müəssisənin ləğvi",
+        "ru": "Ликвидация предприятия"
+      },
+      "values": {
+        "basis": "müəssisənin ləğvi",
+        "basisArticle": "70-ci maddəsinin «a» bəndini",
+        "procedureArticle": "77-ci maddəsini"
+      }
+    },
+    {
+      "id": "probation",
+      "label": {
+        "az": "Sınaq müddətini keçməmə",
+        "ru": "Неудовлетворительный испытательный срок"
+      },
+      "values": {
+        "basis": "sınaq müddətində işçinin özünü doğrultmaması",
+        "basisArticle": "70-ci maddəsinin «d» bəndini",
+        "procedureArticle": "53-cü maddəsinin 4-cü hissəsini"
+      }
+    }
+  ]
+}

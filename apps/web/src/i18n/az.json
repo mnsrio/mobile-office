@@ -67,7 +67,8 @@
     "months": "Ay sayı 1 ilə 12 arasında tam ədəd olmalıdır",
     "seniority": "Stajı tam il kimi yazın",
     "excludedDays": "Çıxılan günləri tam ədəd kimi yazın",
-    "sickRuleNotInForce": "01.05.2026-dan əvvəl başlayan xəstəlik üçün qaydalar hələ əlavə olunmayıb."
+    "sickRuleNotInForce": "01.05.2026-dan əvvəl başlayan xəstəlik üçün qaydalar hələ əlavə olunmayıb.",
+    "periodOrder": "Son tarix başlanğıcdan əvvəl ola bilməz"
   },
   "history": {
     "title": "Tarixçə",
@@ -82,7 +83,8 @@
     "calendar": "İstehsalat təqvimi",
     "vacation": "Məzuniyyət haqqı",
     "sick": "Xəstəlik vərəqəsi",
-    "severance": "İşdən çıxma"
+    "severance": "İşdən çıxma",
+    "seniority": "İş stajı"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -168,5 +170,26 @@
     "unusedLeave": "İstifadə edilməmiş məzuniyyət kompensasiyası",
     "noticeWeeks_one": "İşçi ən azı {{count}} təqvim həftəsi əvvəl rəsmi xəbərdar edilməlidir (ƏM 77.1).",
     "noticeWeeks_other": "İşçi ən azı {{count}} təqvim həftəsi əvvəl rəsmi xəbərdar edilməlidir (ƏM 77.1)."
+  },
+  "seniority": {
+    "title": "İş stajı kalkulyatoru",
+    "period": "{{n}}. dövr",
+    "from": "{{n}}. dövrün başlanğıcı",
+    "to": "{{n}}. dövrün sonu",
+    "remove": "Sil",
+    "add": "Dövr əlavə et",
+    "note": "Son tarix boşdursa, bu gün götürülür (hazırda işləyir). Üst-üstə düşən günlər bir dəfə sayılır. Hər dövr təqvim üzrə il, ay, gün kimi sayılır; 12 ay 1 il edir, günlər isə aya çevrilmir — qanunda ayın gün sayı üçün norma yoxdur.",
+    "total": "Ümumi staj",
+    "years_one": "{{count}} il",
+    "years_other": "{{count}} il",
+    "months_one": "{{count}} ay",
+    "months_other": "{{count}} ay",
+    "days_one": "{{count}} gün",
+    "days_other": "{{count}} gün",
+    "totalDays_one": "Cəmi {{count}} təqvim günü",
+    "totalDays_other": "Cəmi {{count}} təqvim günü",
+    "overlap": "Bəzi dövrlər üst-üstə düşür və ya ardıcıldır — birləşdirildi, günlər bir dəfə sayıldı.",
+    "leaveExtra_one": "Bu staja görə əlavə məzuniyyət: {{count}} təqvim günü (ƏM 116; staj bir işəgötürəndə olmalıdır).",
+    "leaveExtra_other": "Bu staja görə əlavə məzuniyyət: {{count}} təqvim günü (ƏM 116; staj bir işəgötürəndə olmalıdır)."
   }
 }

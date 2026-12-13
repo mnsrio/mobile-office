@@ -23,5 +23,6 @@ it('totals invoice lines with VAT and remembers the seller', async () => {
   expect(screen.getByTestId('invoice-total')).toHaveTextContent('129,80 ₼')
   await userEvent.click(screen.getByRole('checkbox', { name: /ƏDV ödəyicisiyəm/ }))
   expect(screen.getByTestId('invoice-total')).toHaveTextContent('110,00 ₼')
+  expect(screen.getByText('Sözlə: Yüz on manat 00 qəpik')).toBeInTheDocument()
   expect(localStorage.getItem('mobil-office:invoice-seller')).toBe('MMC Nümunə')
 })

@@ -1,0 +1,18 @@
+{
+  "id": "vat",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": {
+        "ratePermille": 180,
+        "registrationThreshold": 20000000
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Vergi Məcəlləsi",
+        "article": "maddə 173.1 (dərəcə), 174.1 (ödəniləcək ƏDV), 155.1 (qeydiyyat həddi)",
+        "url": "https://e-qanun.az/framework/46948",
+        "addedOn": "2026-12-13"
+      }
+    }
+  ]
+}

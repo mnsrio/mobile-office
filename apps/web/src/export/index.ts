@@ -1,4 +1,4 @@
-import { formatManat } from '@mobil-office/core'
+import { type DocBlock, formatManat } from '@mobil-office/core'
 import pdfMake from 'pdfmake/build/pdfmake'
 import pdfFonts from 'pdfmake/build/vfs_fonts'
 import type { Content, TDocumentDefinitions } from 'pdfmake/interfaces'
@@ -69,4 +69,24 @@ export function download(blob: Blob, name: string) {
   a.download = name
   a.click()
   URL.revokeObjectURL(a.href)
+}
+
+export function exportDocPdf(title: string, blocks: DocBlock[], source: string): Promise<Blob> {
+  const style: Record<DocBlock['s'], Partial<Content & object>> = {
+    h: { bold: true, fontSize: 12, alignment: 'center', margin: [0, 10, 0, 4] },
+    sh: { bold: true, margin: [0, 6, 0, 2] },
+    c: { alignment: 'center', margin: [0, 0, 0, 4] },
+    p: { margin: [0, 0, 0, 4] },
+    hint: { fontSize: 7, italics: true, color: '#555', margin: [0, 0, 0, 4] },
+  }
+  const doc: TDocumentDefinitions = {
+    info: { title },
+    content: [
+      { text: title, fontSize: 14, bold: true, alignment: 'center', margin: [0, 0, 0, 8] },
+      ...blocks.map((b) => ({ text: b.t, ...style[b.s] }) as Content),
+      { text: source, fontSize: 7, color: '#555', margin: [0, 16, 0, 0] },
+    ],
+    defaultStyle: { fontSize: 10, lineHeight: 1.2 },
+  }
+  return pdfMake.createPdf(doc).getBlob()
 }

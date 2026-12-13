@@ -1,0 +1,206 @@
+{
+  "id": "leave-order",
+  "title": {
+    "az": "Məzuniyyət əmri",
+    "ru": "Приказ об отпуске"
+  },
+  "source": {
+    "law": "Azərbaycan Respublikasının Əmək Məcəlləsi",
+    "article": "maddə 138.1 (əmrin məcburi rekvizitləri), maddə 114.6",
+    "url": "https://e-qanun.az/framework/46943",
+    "addedOn": "2026-12-13"
+  },
+  "fields": [
+    {
+      "key": "employer",
+      "type": "textarea",
+      "label": {
+        "az": "İşəgötürən (adı, VÖEN, ünvan)",
+        "ru": "Работодатель (название, VÖEN, адрес)"
+      }
+    },
+    {
+      "key": "orderNo",
+      "type": "text",
+      "label": {
+        "az": "Əmrin nömrəsi",
+        "ru": "Номер приказа"
+      }
+    },
+    {
+      "key": "orderDate",
+      "type": "date",
+      "label": {
+        "az": "Əmrin tarixi",
+        "ru": "Дата приказа"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "az": "Şəhər",
+        "ru": "Город"
+      }
+    },
+    {
+      "key": "employee",
+      "type": "text",
+      "label": {
+        "az": "İşçinin adı, atasının adı, soyadı",
+        "ru": "ФИО работника"
+      }
+    },
+    {
+      "key": "position",
+      "type": "text",
+      "label": {
+        "az": "Vəzifə (peşə)",
+        "ru": "Должность (профессия)"
+      }
+    },
+    {
+      "key": "leaveType",
+      "type": "text",
+      "label": {
+        "az": "Məzuniyyətin növü",
+        "ru": "Вид отпуска"
+      },
+      "default": "əmək məzuniyyəti"
+    },
+    {
+      "key": "workYear",
+      "type": "text",
+      "label": {
+        "az": "İş ili (məs. 01.03.2025 – 28.02.2026)",
+        "ru": "Рабочий год"
+      }
+    },
+    {
+      "key": "startDate",
+      "type": "date",
+      "label": {
+        "az": "Başlanğıc tarixi",
+        "ru": "Дата начала"
+      }
+    },
+    {
+      "key": "days",
+      "type": "number",
+      "label": {
+        "az": "Müddəti (təqvim günü)",
+        "ru": "Продолжительность (календарных дней)"
+      }
+    },
+    {
+      "key": "endDate",
+      "type": "date",
+      "label": {
+        "az": "Son günü (boşdursa hesablanır)",
+        "ru": "Последний день (если пусто — рассчитывается)"
+      }
+    },
+    {
+      "key": "returnDate",
+      "type": "date",
+      "label": {
+        "az": "İşə çıxma tarixi (boşdursa hesablanır)",
+        "ru": "Дата выхода на работу (если пусто — рассчитывается)"
+      }
+    },
+    {
+      "key": "applicationDate",
+      "type": "date",
+      "label": {
+        "az": "Ərizənin tarixi",
+        "ru": "Дата заявления"
+      }
+    },
+    {
+      "key": "signerPosition",
+      "type": "text",
+      "label": {
+        "az": "İmzalayan şəxsin vəzifəsi",
+        "ru": "Должность подписывающего"
+      }
+    },
+    {
+      "key": "signerName",
+      "type": "text",
+      "label": {
+        "az": "İmzalayan şəxsin adı, soyadı",
+        "ru": "Имя, фамилия подписывающего"
+      }
+    }
+  ],
+  "body": [
+    {
+      "s": "c",
+      "t": "{{employer}}"
+    },
+    {
+      "s": "h",
+      "t": "ƏMR № {{orderNo}}"
+    },
+    {
+      "s": "c",
+      "t": "{{city}}, {{orderDate}}"
+    },
+    {
+      "s": "h",
+      "t": "Məzuniyyət verilməsi haqqında"
+    },
+    {
+      "s": "p",
+      "t": "Azərbaycan Respublikası Əmək Məcəlləsinin 138-ci maddəsinin 1-ci hissəsini rəhbər tutaraq ƏMR EDİRƏM:"
+    },
+    {
+      "s": "p",
+      "t": "1. Aşağıdakı işçiyə məzuniyyət verilsin:"
+    },
+    {
+      "s": "p",
+      "t": "İşçi: {{employee}}"
+    },
+    {
+      "s": "p",
+      "t": "Vəzifəsi (peşəsi): {{position}}"
+    },
+    {
+      "s": "p",
+      "t": "Məzuniyyətin növü: {{leaveType}}"
+    },
+    {
+      "s": "p",
+      "t": "İş ili: {{workYear}}"
+    },
+    {
+      "s": "p",
+      "t": "Müddəti: {{days}} təqvim günü"
+    },
+    {
+      "s": "p",
+      "t": "Başlanır: {{startDate}}"
+    },
+    {
+      "s": "p",
+      "t": "Qurtarır: {{endDate}} (daxil olmaqla)"
+    },
+    {
+      "s": "p",
+      "t": "İşə başlamalıdır: {{returnDate}}"
+    },
+    {
+      "s": "p",
+      "t": "Əsas: işçinin {{applicationDate}} tarixli ərizəsi."
+    },
+    {
+      "s": "p",
+      "t": "{{signerPosition}} ____________ {{signerName}}"
+    },
+    {
+      "s": "p",
+      "t": "Əmrlə tanış oldum: ____________ {{employee}}   «____» ____________ 20___"
+    }
+  ]
+}

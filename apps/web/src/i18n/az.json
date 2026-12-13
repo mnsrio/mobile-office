@@ -62,7 +62,10 @@
     "multiplier": "Əmsal ən azı 2 olmalıdır (ən çox 3 onluq rəqəm)",
     "unionFee": "Həmkarlar haqqı 0–5% arası, ən çox 1 onluq rəqəm",
     "exemptionMainOnly": "Güzəştlər yalnız əsas iş yerində tətbiq olunur",
-    "unreachable": "İşlənmiş gün 0 olduqda bu net məbləğə çatmaq mümkün deyil"
+    "unreachable": "İşlənmiş gün 0 olduqda bu net məbləğə çatmaq mümkün deyil",
+    "leaveDays": "Gün sayını müsbət tam ədəd kimi yazın",
+    "months": "Ay sayı 1 ilə 12 arasında tam ədəd olmalıdır",
+    "seniority": "Stajı tam il kimi yazın"
   },
   "history": {
     "title": "Tarixçə",
@@ -74,7 +77,8 @@
   "nav": {
     "label": "Alətlər",
     "payroll": "Əmək haqqı",
-    "calendar": "İstehsalat təqvimi"
+    "calendar": "İstehsalat təqvimi",
+    "vacation": "Məzuniyyət haqqı"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -95,5 +99,27 @@
       "rest": "Keçirilmiş istirahət günü"
     },
     "months": "Yanvar,Fevral,Mart,Aprel,May,İyun,İyul,Avqust,Sentyabr,Oktyabr,Noyabr,Dekabr"
+  },
+  "vacation": {
+    "title": "Məzuniyyət haqqı",
+    "salary": "Orta aylıq maaş (son 12 ay, ₼)",
+    "earningsTotal": "Həmin ayların qazancının cəmi (₼)",
+    "days": "Məzuniyyət günləri (təqvim)",
+    "months": "Tam işlənmiş ay sayı (12-dən az işləyibsə)",
+    "start": "Başlama tarixi",
+    "seniority": "Əmək stajı (il, bu müəssisədə)",
+    "extendedBase": "30 günlük əsas məzuniyyət hüququ var (ƏM 114.3)",
+    "simpleNote": "Son 12 ayda maaş eyni olubsa, onu yazın. Birdəfəlik ödənişlər daxil edilmir.",
+    "amount": "Məzuniyyət haqqı (vergilərdən əvvəl)",
+    "taxNote": "Bu məbləğdən ayın əmək haqqı kimi vergi və sığorta haqları tutulur.",
+    "monthlyAverage": "Orta aylıq qazanc",
+    "daily": "Bir günlük (÷ 30,4)",
+    "lastDay": "Məzuniyyətin son günü",
+    "extended_one": "Məzuniyyətə {{count}} bayram günü düşür, ona görə müddət uzanır.",
+    "extended_other": "Məzuniyyətə {{count}} bayram günü düşür, ona görə müddət uzanır.",
+    "endUnavailable": "Bu il üçün istehsalat təqvimi hələ əlavə olunmayıb, son gün hesablanmır.",
+    "entitlement": "Hüquq",
+    "daysUnit": "gün",
+    "apply": "Tətbiq et"
   }
 }

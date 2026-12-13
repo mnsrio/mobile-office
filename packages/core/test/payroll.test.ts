@@ -54,6 +54,8 @@ describe('calculatePayroll — mexanizm', () => {
     ['workedDays > normDays', { workedDays: 23, normDays: 22 }],
     ['workedDays without normDays', { workedDays: 10 }],
     ['overtime without normHours', { overtimeHours: 5 }],
+    ['non-numeric overtime hours', { overtimeHours: Number.NaN, normHours: 168 }],
+    ['negative overtime hours', { overtimeHours: -2, normHours: 168 }],
     ['multiplier below legal minimum', { overtimeHours: 5, normHours: 160, overtimeMultiplierPermille: 1500 }],
     ['unknown exemption', { exemptionCodes: ['999'] }],
     ['exemption at additional workplace', { exemptionCodes: ['102.2'], mainWorkplace: false }],

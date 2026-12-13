@@ -68,7 +68,8 @@ export function calculatePayroll(input: PayrollInput, rules: PayrollRules = load
   }
 
   let overtime = 0
-  if (input.overtimeHours) {
+  // 0 = artıq iş yoxdur; NaN və mənfi dəyər səssizcə nəzərə alınmamalı, xəta verilməlidir
+  if (input.overtimeHours !== undefined && input.overtimeHours !== 0) {
     const min = selectVersion(rules.overtime, date).value.minMultiplierPermille
     const mult = input.overtimeMultiplierPermille ?? min
     if (!(input.overtimeHours > 0) || !(input.normHours! > 0)) fail('İş vaxtından artıq iş üçün saat norması lazımdır')

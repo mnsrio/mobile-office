@@ -31,7 +31,7 @@ export const initialForm = (): PayrollForm => ({
   direction: 'gross',
   amount: '',
   sector: 'private',
-  date: new Date().toISOString().slice(0, 10),
+  date: today(),
   workedDays: '',
   normDays: '',
   bonus: '',
@@ -49,6 +49,12 @@ export type ComputeOutcome =
   | { kind: 'error'; key: 'errors.ruleNotInForce' | 'errors.invalid'; detail?: string }
   | { kind: 'ok'; input: PayrollInput; result: PayrollResult; diff: number }
 
+/** Yerli təqvim tarixi (UTC deyil): Bakıda gecə yarısından sonra yeni günün qaydaları tətbiq olunsun. */
+const today = () => {
+  const d = new Date()
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+}
+
 const num = (s: string) => (s.trim() === '' ? undefined : Number(s.replace(',', '.').replace(/\s/g, '')))
 
 /** Sadə rejim yalnız görünən sahələri (istiqamət, məbləğ, sektor) istifadə edir; ətraflı sahələr yadda qalır, amma tətbiq olunmur. */
@@ -63,7 +69,7 @@ export function compute(form: PayrollForm, mode: Mode): ComputeOutcome {
   try {
     const input: Omit<PayrollInput, 'baseSalary'> =
       mode === 'simple'
-        ? { date: new Date().toISOString().slice(0, 10), sector: form.sector }
+        ? { date: today(), sector: form.sector }
         : {
             date: form.date,
             sector: form.sector,

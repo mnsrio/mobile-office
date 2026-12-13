@@ -28,3 +28,15 @@ it('applies a dismissal preset', async () => {
   await userEvent.selectOptions(screen.getByLabelText('Hazır əsas'), 'redundancy')
   expect(screen.getByTestId('doc-preview')).toHaveTextContent('Məcəlləsinin 70-ci maddəsinin «b» bəndini və 71-ci və 77-ci maddələrini rəhbər tutaraq')
 })
+
+it('lists e-system lines for the dismissal order and copies one', async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true })
+  render(<App />)
+  await userEvent.click(screen.getByRole('link', { name: 'Sənədlər' }))
+  await userEvent.selectOptions(screen.getByLabelText('Sənəd'), 'dismissal-order')
+  await userEvent.type(screen.getByLabelText('İşçinin FİN-i (elektron sistem üçün)'), '5ABCD12')
+  await userEvent.click(screen.getByRole('button', { name: 'Kopyala: İşçinin FİN-i' }))
+  expect(writeText).toHaveBeenCalledWith('5ABCD12')
+  expect(screen.getByRole('button', { name: 'Kopyala: İşçinin FİN-i' })).toHaveTextContent('Kopyalandı')
+})

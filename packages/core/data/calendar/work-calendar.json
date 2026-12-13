@@ -1,0 +1,192 @@
+{
+  "id": "work-calendar",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31",
+      "value": {
+        "weekLengthDays": 5,
+        "dayHours": 8,
+        "shortenedByHours": 1,
+        "nonWorkingDays": [
+          {
+            "date": "2026-01-01",
+            "kind": "holiday",
+            "label": {
+              "az": "Yeni il bayramı",
+              "ru": "Новый год"
+            }
+          },
+          {
+            "date": "2026-01-02",
+            "kind": "holiday",
+            "label": {
+              "az": "Yeni il bayramı",
+              "ru": "Новый год"
+            }
+          },
+          {
+            "date": "2026-01-20",
+            "kind": "mourning",
+            "label": {
+              "az": "Ümumxalq hüzn günü",
+              "ru": "День всенародной скорби"
+            }
+          },
+          {
+            "date": "2026-03-08",
+            "kind": "holiday",
+            "label": {
+              "az": "Qadınlar günü",
+              "ru": "Женский день"
+            }
+          },
+          {
+            "date": "2026-03-20",
+            "kind": "holiday",
+            "label": {
+              "az": "Novruz bayramı",
+              "ru": "Новруз байрамы"
+            }
+          },
+          {
+            "date": "2026-03-20",
+            "kind": "holiday",
+            "label": {
+              "az": "Ramazan bayramı",
+              "ru": "Рамазан байрамы"
+            }
+          },
+          {
+            "date": "2026-03-21",
+            "kind": "holiday",
+            "label": {
+              "az": "Novruz bayramı",
+              "ru": "Новруз байрамы"
+            }
+          },
+          {
+            "date": "2026-03-21",
+            "kind": "holiday",
+            "label": {
+              "az": "Ramazan bayramı",
+              "ru": "Рамазан байрамы"
+            }
+          },
+          {
+            "date": "2026-03-22",
+            "kind": "holiday",
+            "label": {
+              "az": "Novruz bayramı",
+              "ru": "Новруз байрамы"
+            }
+          },
+          {
+            "date": "2026-03-23",
+            "kind": "holiday",
+            "label": {
+              "az": "Novruz bayramı",
+              "ru": "Новруз байрамы"
+            }
+          },
+          {
+            "date": "2026-03-24",
+            "kind": "holiday",
+            "label": {
+              "az": "Novruz bayramı",
+              "ru": "Новруз байрамы"
+            }
+          },
+          {
+            "date": "2026-05-09",
+            "kind": "holiday",
+            "label": {
+              "az": "Faşizm üzərində qələbə günü",
+              "ru": "День победы над фашизмом"
+            }
+          },
+          {
+            "date": "2026-05-27",
+            "kind": "holiday",
+            "label": {
+              "az": "Qurban bayramı",
+              "ru": "Гурбан байрамы"
+            }
+          },
+          {
+            "date": "2026-05-28",
+            "kind": "holiday",
+            "label": {
+              "az": "Qurban bayramı",
+              "ru": "Гурбан байрамы"
+            }
+          },
+          {
+            "date": "2026-05-28",
+            "kind": "holiday",
+            "label": {
+              "az": "Müstəqillik Günü",
+              "ru": "День независимости"
+            }
+          },
+          {
+            "date": "2026-06-15",
+            "kind": "holiday",
+            "label": {
+              "az": "Azərbaycan xalqının milli qurtuluş günü",
+              "ru": "День национального спасения азербайджанского народа"
+            }
+          },
+          {
+            "date": "2026-06-26",
+            "kind": "holiday",
+            "label": {
+              "az": "Silahlı Qüvvələr günü",
+              "ru": "День Вооружённых сил"
+            }
+          },
+          {
+            "date": "2026-11-08",
+            "kind": "holiday",
+            "label": {
+              "az": "Zəfər Günü",
+              "ru": "День Победы"
+            }
+          },
+          {
+            "date": "2026-11-09",
+            "kind": "holiday",
+            "label": {
+              "az": "Dövlət bayrağı günü",
+              "ru": "День Государственного флага"
+            }
+          },
+          {
+            "date": "2026-12-31",
+            "kind": "holiday",
+            "label": {
+              "az": "Dünya azərbaycanlılarının həmrəyliyi günü",
+              "ru": "День солидарности азербайджанцев мира"
+            }
+          }
+        ],
+        "restDays": [
+          "2026-03-09",
+          "2026-03-25",
+          "2026-03-26",
+          "2026-03-27",
+          "2026-03-30",
+          "2026-05-11",
+          "2026-05-29",
+          "2026-11-10"
+        ]
+      },
+      "source": {
+        "law": "ƏƏSMN Kollegiyasının 11.12.2025 tarixli 3-17/3-5-31/2025 nömrəli qərarı (2026-cı ilin istehsalat təqvimi); NK-nın 02.12.2025 tarixli 362 nömrəli qərarı",
+        "article": "ƏM 89, 90, 105, 106, 108.1",
+        "url": "https://sosial.gov.az/az/faydali/istehsalat-teqvimi/2026-ci-ilin-istehsalat-teqvimi",
+        "addedOn": "2026-12-13"
+      }
+    }
+  ]
+}

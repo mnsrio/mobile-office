@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Button } from '@/components/ui/button'
+import { Button, buttonVariants } from '@/components/ui/button'
 import { type Lang, type Mode, usePrefs } from '@/state/prefs'
 
-export function Layout({ children }: { children: ReactNode }) {
+export function Layout({ children, page = 'payroll' }: { children: ReactNode; page?: string }) {
   const { t } = useTranslation()
   const { lang, mode, setLang, setMode } = usePrefs()
   return (
@@ -27,6 +27,18 @@ export function Layout({ children }: { children: ReactNode }) {
           </div>
         </div>
       </header>
+      <nav aria-label={t('nav.label')} className="flex gap-1 border-b pb-2">
+        {(['payroll', 'calendar'] as const).map((p) => (
+          <a
+            key={p}
+            href={`#/${p}`}
+            aria-current={page === p ? 'page' : undefined}
+            className={buttonVariants({ size: 'sm', variant: page === p ? 'secondary' : 'ghost' })}
+          >
+            {t(`nav.${p}`)}
+          </a>
+        ))}
+      </nav>
       <main className="flex-1">{children}</main>
       <footer className="border-t pt-3 text-sm text-muted-foreground">{t('disclaimer')}</footer>
     </div>

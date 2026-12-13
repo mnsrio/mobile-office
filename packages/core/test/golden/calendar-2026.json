@@ -1,0 +1,71 @@
+{
+  "source": {
+    "law": "2026-cı ilin istehsalat təqvimi (ƏƏSMN)",
+    "url": "https://sosial.gov.az/az/faydali/istehsalat-teqvimi/2026-ci-ilin-istehsalat-teqvimi"
+  },
+  "year": 2026,
+  "annualHours": 1922,
+  "annualWorkDays": 241,
+  "months": [
+    {
+      "month": 1,
+      "workDays": 19,
+      "normHours": 151
+    },
+    {
+      "month": 2,
+      "workDays": 20,
+      "normHours": 160
+    },
+    {
+      "month": 3,
+      "workDays": 14,
+      "normHours": 111
+    },
+    {
+      "month": 4,
+      "workDays": 22,
+      "normHours": 176
+    },
+    {
+      "month": 5,
+      "workDays": 17,
+      "normHours": 134
+    },
+    {
+      "month": 6,
+      "workDays": 20,
+      "normHours": 159
+    },
+    {
+      "month": 7,
+      "workDays": 23,
+      "normHours": 184
+    },
+    {
+      "month": 8,
+      "workDays": 21,
+      "normHours": 168
+    },
+    {
+      "month": 9,
+      "workDays": 22,
+      "normHours": 176
+    },
+    {
+      "month": 10,
+      "workDays": 22,
+      "normHours": 176
+    },
+    {
+      "month": 11,
+      "workDays": 19,
+      "normHours": 152
+    },
+    {
+      "month": 12,
+      "workDays": 22,
+      "normHours": 175
+    }
+  ]
+}

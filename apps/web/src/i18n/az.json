@@ -86,7 +86,8 @@
     "severance": "İşdən çıxma",
     "seniority": "İş stajı",
     "templates": "Sənədlər",
-    "vat": "ƏDV"
+    "vat": "ƏDV",
+    "simplified": "Sadələşdirilmiş vergi"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -199,7 +200,12 @@
     "document": "Sənəd",
     "preset": "Hazır əsas",
     "pdf": "PDF yüklə",
-    "note": "Boş qalan sahələr çapda xətt kimi qalır, əl ilə doldurmaq olar. Əmək müqaviləsi ƏM-in 1-ci əlavəsindəki nümunəvi formadır; əmrlər ƏM 84 və 138.1-də tələb olunan məlumatlarla tərtib edilib. Hazır əsasları və mətni imzalamazdan əvvəl yoxlayın. Əmək müqaviləsi və xitam əmrləri həm də elektron informasiya sisteminə daxil edilməlidir (ƏM 49)."
+    "note": "Boş qalan sahələr çapda xətt kimi qalır, əl ilə doldurmaq olar. Əmək müqaviləsi ƏM-in 1-ci əlavəsindəki nümunəvi formadır; əmrlər ƏM 84 və 138.1-də tələb olunan məlumatlarla tərtib edilib. Hazır əsasları və mətni imzalamazdan əvvəl yoxlayın. Əmək müqaviləsi və xitam əmrləri həm də elektron informasiya sisteminə daxil edilməlidir (ƏM 49).",
+    "portalTitle": "Elektron sistemə daxil etmək üçün",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "portalNote": "Bildiriş e-social.gov.az portalında gücləndirilmiş elektron imza (ASAN İmza və ya SİMA) ilə imzalanır; müqavilə və xitam yalnız bundan sonra hüquqi qüvvəyə minir (ƏM 49). Boş sətirləri portalda özünüz doldurun.",
+    "portalLink": "e-social.gov.az portalını aç"
   },
   "vat": {
     "title": "ƏDV kalkulyatoru",
@@ -221,5 +227,23 @@
     "excess": "Artıq ödənilmiş (əvəzləşdiriləcək) ƏDV",
     "mustRegister": "Həcm həddən ({{limit}}) çoxdur — ƏDV qeydiyyatına ərizə verilməlidir (VM 155.1).",
     "noRegister": "Həcm həddən ({{limit}}) çox deyil — dövriyyəyə görə ƏDV qeydiyyatı məcburi deyil (VM 155.1)."
+  },
+  "simplified": {
+    "title": "Sadələşdirilmiş vergi kalkulyatoru",
+    "category": "Vergi ödəyicisi",
+    "general": "Ümumi qayda — 12 ayda həcm 200 000 ₼-a qədər (VM 218.1.1)",
+    "tradeCatering": "Ticarət və ya ictimai iaşə — həcm 200 000 ₼-dan çox (VM 218.1.2)",
+    "revenue": "Ümumi hasilat (₼)",
+    "revenueTrade": "Ümumi hasilat (₼, qiyməti tənzimlənən mallar və POS xidmətləri çıxılmaqla)",
+    "date": "Hesabat dövrünün son günü",
+    "otherIncome": "Satışdankənar gəlirlər (₼)",
+    "posServices": "Əhaliyə xidmətlər üzrə POS-terminal ödənişləri (₼)",
+    "last12Months": "Son 12 ayın vergi tutulan əməliyyatları (₼)",
+    "note": "Hesabat dövrü rübdür (VM 221.2). Ödəmə mənbəyində vergi tutulmuş gəlirlər bazaya daxil edilmir (VM 219.1).",
+    "total": "Ödəniləcək sadələşdirilmiş vergi",
+    "main": "{{rate}}% × {{base}}",
+    "pos": "POS ilə əhaliyə xidmətlər ({{rate}}%)",
+    "eligible": "Həcm həddi ({{limit}}) keçmir — sadələşdirilmiş vergi ödəyicisi olmaq hüququ var (VM 218.1.1).",
+    "notEligible": "Həcm həddi ({{limit}}) keçir — ümumi qaydada sadələşdirilmiş vergi hüququ yoxdur, ƏDV qeydiyyatı tələb oluna bilər (VM 155.1, 218.1.1)."
   }
 }

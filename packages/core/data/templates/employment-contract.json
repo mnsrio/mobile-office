@@ -794,5 +794,53 @@
       "s": "p",
       "t": "Qeyd: Əmək Məcəlləsinin 43-cü maddəsində nəzərdə tutulan əmək müqaviləsinin məzmununa daxil olan şərtlər, məlumatlar həmin müqavilə tərtib edilərkən hökmən göstərilməlidir. Bu nümunədə göstərilən əlavə müddəaların, şərtlərin hər biri, konkret hallarda işəgötürən və işçi tərəfindən əmək müqaviləsi bağlanarkən razılaşdırılaraq tərtib edilir. Lakin bütün hallarda işəgötürən əmək müqaviləsinin məzmununu bu nümunədə göstərilən qaydada dolğun şəkildə tərtib etməyə borcludur. İşəgötürən bu nümunəyə tam uyğun olan əmək müqaviləsinin formalarını kifayət miqdarda nəşriyyat üsulu ilə hazırlanmasını təmin etməlidir. Əmək müqaviləsinin formasındakı boş yerlər əl ilə və ya makinada, kompüterdə səliqə ilə yazılmalıdır, məlumatların pozulmasına, qaralanmasına yol verilməməlidir."
     }
-  ]
+  ],
+  "portal": {
+    "title": "Əmək müqaviləsinin bağlanılması ilə bağlı əmək müqaviləsi bildirişi",
+    "url": "https://e-social.gov.az/",
+    "source": {
+      "law": "Azərbaycan Respublikası Nazirlər Kabinetinin 06.06.2014-cü il tarixli 183 nömrəli Qərarı ilə təsdiq edilmiş Qaydalar",
+      "article": "bənd 4.2 (sistemin özü doldurduğu), 4.3 (əl ilə daxil edilən məlumatlar)",
+      "url": "https://e-qanun.az/framework/27836",
+      "addedOn": "2026-12-13"
+    },
+    "items": [
+      {
+        "label": "İşçinin FİN-i (qalan şəxsi məlumatları sistem özü doldurur)",
+        "value": "{{employee}}"
+      },
+      {
+        "label": "İşəgötürənin səlahiyyətlərini həyata keçirən şəxs: vəzifəsi, soyadı, adı, atasının adı, FİN, şəxsiyyət sənədi",
+        "value": "{{employer}}"
+      },
+      {
+        "label": "İşçinin yaşadığı ünvan, əlaqə telefonları",
+        "value": "{{employeeAddress}}"
+      },
+      {
+        "label": "İş yerinin adı, faktiki ünvan, əsas/əlavə iş yeri, vəzifə (peşə)",
+        "value": "{{position}}"
+      },
+      {
+        "label": "Əmək müqaviləsinin bağlanıldığı tarix",
+        "value": "{{contractDate}}"
+      },
+      {
+        "label": "Əmək müqaviləsinin növü (müddətsiz: hə/yox)",
+        "value": "{{indefinite}}"
+      },
+      {
+        "label": "Müddətli müqavilənin qurtardığı tarix",
+        "value": ""
+      },
+      {
+        "label": "Aylıq əməkhaqqı (manatla)",
+        "value": "{{salary}}"
+      },
+      {
+        "label": "Əməyin ödənilməsi forması (işəmuzd və ya vaxtamuzd)",
+        "value": ""
+      }
+    ]
+  }
 }

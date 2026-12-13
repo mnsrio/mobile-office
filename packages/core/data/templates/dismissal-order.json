@@ -114,6 +114,22 @@
         "az": "İmzalayan şəxsin adı, soyadı",
         "ru": "Имя, фамилия подписывающего"
       }
+    },
+    {
+      "key": "employeeFin",
+      "type": "text",
+      "label": {
+        "az": "İşçinin FİN-i (elektron sistem üçün)",
+        "ru": "FİN работника (для электронной системы)"
+      }
+    },
+    {
+      "key": "noticeNo",
+      "type": "text",
+      "label": {
+        "az": "Bağlanma bildirişinin nömrəsi və tarixi",
+        "ru": "Номер и дата уведомления о заключении"
+      }
     }
   ],
   "body": [
@@ -231,5 +247,41 @@
         "procedureArticle": "53-cü maddəsinin 4-cü hissəsini"
       }
     }
-  ]
+  ],
+  "portal": {
+    "title": "Əmək müqaviləsinə xitam verilməsi ilə bağlı əmək müqaviləsi bildirişi",
+    "url": "https://e-social.gov.az/",
+    "source": {
+      "law": "Azərbaycan Respublikası Nazirlər Kabinetinin 06.06.2014-cü il tarixli 183 nömrəli Qərarı ilə təsdiq edilmiş Qaydalar",
+      "article": "bənd 6.1",
+      "url": "https://e-qanun.az/framework/27836",
+      "addedOn": "2026-12-13"
+    },
+    "items": [
+      {
+        "label": "Xitam barədə əmrin nömrəsi və tarixi",
+        "value": "№ {{orderNo}}, {{orderDate}}"
+      },
+      {
+        "label": "Xitamın əsası",
+        "value": "{{basis}}"
+      },
+      {
+        "label": "İşəgötürənin adı",
+        "value": "{{employer}}"
+      },
+      {
+        "label": "İşçinin soyadı, adı, atasının adı",
+        "value": "{{employee}}"
+      },
+      {
+        "label": "İşçinin FİN-i",
+        "value": "{{employeeFin}}"
+      },
+      {
+        "label": "Müqavilənin bağlanılması ilə bağlı bildirişin nömrəsi və tarixi",
+        "value": "{{noticeNo}}"
+      }
+    ]
+  }
 }

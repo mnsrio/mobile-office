@@ -1,4 +1,4 @@
-import { fillTemplate, loadTemplates } from '@mobil-office/core'
+import { fillTemplate, loadTemplates, portalItems } from '@mobil-office/core'
 import { useId, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Button } from '@/components/ui/button'
@@ -22,9 +22,17 @@ export function Templates() {
   const [values, setValues] = useState(() => initialValues(tpl))
   const choose = (next: string) => {
     setTplId(next)
+    setCopied(undefined)
     setValues(initialValues(templates.find((x) => x.id === next)!))
   }
-  const blocks = fillTemplate(tpl, withComputed(tpl, values))
+  const filled = withComputed(tpl, values)
+  const blocks = fillTemplate(tpl, filled)
+  const portal = portalItems(tpl, filled)
+  const [copied, setCopied] = useState<number>()
+  const copy = async (i: number, text: string) => {
+    await navigator.clipboard.writeText(text)
+    setCopied(i)
+  }
   const title = tpl.docTitle ?? tpl.title.az.toUpperCase()
   const source = `${tpl.source.law}, ${tpl.source.article}`
   const pdf = async () => {
@@ -83,6 +91,34 @@ export function Templates() {
           <a className="mt-3 text-xs text-muted-foreground underline" href={tpl.source.url} target="_blank" rel="noreferrer">{source}</a>
         </CardContent>
       </Card>
+      {tpl.portal && (
+        <Card>
+          <CardContent className="flex flex-col gap-3">
+            <h3 className="font-semibold">{t('templates.portalTitle')}</h3>
+            <p className="text-sm text-muted-foreground" lang="az">{tpl.portal.title}</p>
+            <ol className="flex flex-col gap-2">
+              {portal.map((item, i) => (
+                <li key={i} className="flex items-start justify-between gap-3 border-b pb-2 text-sm last:border-0">
+                  <div className="flex flex-col gap-0.5" lang="az">
+                    <span className="text-muted-foreground">{item.label}</span>
+                    <span className="whitespace-pre-line">{item.value || '—'}</span>
+                  </div>
+                  {item.value && (
+                    <Button type="button" size="sm" variant="outline" aria-label={`${t('templates.copy')}: ${item.label}`} onClick={() => copy(i, item.value)}>
+                      {copied === i ? t('templates.copied') : t('templates.copy')}
+                    </Button>
+                  )}
+                </li>
+              ))}
+            </ol>
+            <p className="text-sm text-muted-foreground">{t('templates.portalNote')}</p>
+            <a className="text-sm underline" href={tpl.portal.url} target="_blank" rel="noreferrer">{t('templates.portalLink')}</a>
+            <a className="text-xs text-muted-foreground underline" href={tpl.portal.source.url} target="_blank" rel="noreferrer">
+              {tpl.portal.source.law}, {tpl.portal.source.article}
+            </a>
+          </CardContent>
+        </Card>
+      )}
     </div>
   )
 }

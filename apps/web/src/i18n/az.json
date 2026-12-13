@@ -90,7 +90,8 @@
     "simplified": "Sadələşdirilmiş vergi",
     "penalty": "Vergi cərimələri",
     "currency": "Məzənnə",
-    "invoice": "Faktura"
+    "invoice": "Faktura",
+    "words": "Məbləğ sözlə"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -300,5 +301,12 @@
     "vat": "ƏDV {{rate}}%",
     "total": "Ödənilməli məbləğ",
     "note": "Bu, ödəniş üçün hesab-fakturadır. Vergi Məcəlləsinin 71-1-ci maddəsi ilə tələb olunan elektron qaimə-faktura vergi orqanının sistemində ayrıca tərtib edilir; bu sənəd onu əvəz etmir."
+  },
+  "words": {
+    "title": "Məbləğ sözlə",
+    "amount": "Məbləğ, ₼",
+    "az": "Azərbaycanca",
+    "ru": "Rusca",
+    "inWords": "Sözlə"
   }
 }

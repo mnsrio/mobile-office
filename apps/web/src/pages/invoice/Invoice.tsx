@@ -1,4 +1,4 @@
-import { formatManat } from '@mobil-office/core'
+import { amountInWords, formatManat } from '@mobil-office/core'
 import { useId, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Button } from '@/components/ui/button'
@@ -66,6 +66,7 @@ export function Invoice() {
         ...(form.withVat ? [[t('invoice.vat', { rate: r.ratePermille! / 10 }), m(r.vat)] as [string, string]] : []),
         [t('invoice.total'), m(r.total)],
       ],
+      inWords: `${t('words.inWords')}: ${amountInWords(r.total, lang)}`,
       note: t('invoice.note'),
     })
     x.download(blob, `faktura-${form.number || form.date}.pdf`)
@@ -137,6 +138,7 @@ export function Invoice() {
               <dt className="font-semibold">{t('invoice.total')}</dt>
               <dd data-testid="invoice-total" className="text-xl font-semibold tabular-nums">{m(out.result.total)}</dd>
             </dl>
+            <p className="text-sm">{t('words.inWords')}: {amountInWords(out.result.total, lang)}</p>
             <Button type="button" className="self-start" onClick={pdf}>{t('templates.pdf')}</Button>
           </CardContent>
         </Card>

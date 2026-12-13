@@ -98,6 +98,7 @@ export interface InvoicePdf {
   head: string[]
   rows: string[][]
   totals: [string, string][]
+  inWords: string
   note: string
 }
 
@@ -123,8 +124,9 @@ export function exportInvoicePdf(d: InvoicePdf): Promise<Blob> {
       {
         table: { widths: ['*', 'auto'], body: d.totals.map(([l, v], i) => [{ text: l, alignment: 'right', bold: i === d.totals.length - 1 }, { text: v, alignment: 'right', bold: i === d.totals.length - 1 }]) },
         layout: 'noBorders',
-        margin: [0, 8, 0, 24],
+        margin: [0, 8, 0, 6],
       },
+      { text: d.inWords, margin: [0, 0, 0, 24] },
       { columns: [{ text: '____________________\n' + d.parties[0]![0] }, { text: '____________________\nM.Y.', alignment: 'right' }] },
       { text: d.note, fontSize: 7, color: '#555', margin: [0, 24, 0, 0] },
     ] as Content[],

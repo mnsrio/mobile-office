@@ -1,0 +1,20 @@
+{
+  "id": "tax-penalty",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": {
+        "interestPermillePerDay": 1,
+        "understatementPermille": 500,
+        "monitoringPermille": 250,
+        "lateReturnFine": 4000
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Vergi Məcəlləsi",
+        "article": "maddə 57.1 (hesabat vaxtında verilmədikdə 40 ₼), 58.1 (azaldılmış vergi 50%), 58.1-1 (üfüqi monitorinq 25%), 59.1–59.2 (gündə 0,1%, yoxlamada ən çox 1 il)",
+        "url": "https://e-qanun.az/framework/46948",
+        "addedOn": "2026-12-13"
+      }
+    }
+  ]
+}

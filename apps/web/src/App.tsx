@@ -8,9 +8,10 @@ import { Severance } from '@/pages/severance/Severance'
 import { Templates } from '@/pages/templates/Templates'
 import { Sick } from '@/pages/sick/Sick'
 import { Vacation } from '@/pages/vacation/Vacation'
+import { Vat } from '@/pages/vat/Vat'
 import { PrefsProvider } from '@/state/prefs'
 
-const pages = { payroll: Payroll, vacation: Vacation, sick: Sick, severance: Severance, seniority: Seniority, templates: Templates, calendar: Calendar }
+const pages = { payroll: Payroll, vacation: Vacation, sick: Sick, severance: Severance, seniority: Seniority, templates: Templates, calendar: Calendar, vat: Vat }
 export type PageId = keyof typeof pages
 const fromHash = (): PageId => (window.location.hash.slice(2) in pages ? (window.location.hash.slice(2) as PageId) : 'payroll')
 

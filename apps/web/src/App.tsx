@@ -1,5 +1,11 @@
-import { CORE_VERSION } from '@mobil-office/core'
+import './i18n'
+import { Layout } from '@/components/Layout'
+import { PrefsProvider } from '@/state/prefs'
 
 export default function App() {
-  return <main className="p-4">Mobil Office (core {CORE_VERSION})</main>
+  return (
+    <PrefsProvider>
+      <Layout>{null}</Layout>
+    </PrefsProvider>
+  )
 }

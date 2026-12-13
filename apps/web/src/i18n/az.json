@@ -1,0 +1,6 @@
+{
+  "app": { "title": "Mobil Office" },
+  "mode": { "simple": "Sadə", "detailed": "Ətraflı", "label": "Rejim" },
+  "lang": { "label": "Dil" },
+  "disclaimer": "Hesablamalar məlumat xarakterlidir, rəsmi məsləhət deyil. Qaydalar və mənbələr hər nəticənin yanında göstərilir."
+}

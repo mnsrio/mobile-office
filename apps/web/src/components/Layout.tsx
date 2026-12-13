@@ -27,8 +27,8 @@ export function Layout({ children, page = 'payroll' }: { children: ReactNode; pa
           </div>
         </div>
       </header>
-      <nav aria-label={t('nav.label')} className="flex gap-1 border-b pb-2">
-        {(['payroll', 'calendar'] as const).map((p) => (
+      <nav aria-label={t('nav.label')} className="flex flex-wrap gap-1 border-b pb-2">
+        {(['payroll', 'vacation', 'calendar'] as const).map((p) => (
           <a
             key={p}
             href={`#/${p}`}

@@ -1,0 +1,25 @@
+{
+  "id": "leave",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "value": {
+        "baseDays": 21,
+        "extendedBaseDays": 30,
+        "seniority": [
+          { "minYears": 5, "days": 2 },
+          { "minYears": 10, "days": 4 },
+          { "minYears": 15, "days": 6 }
+        ],
+        "referenceMonths": 12,
+        "avgMonthDaysTenths": 304
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Əmək Məcəlləsi",
+        "article": "114.2, 114.3, 114.6, 116.1, 140.1–140.3",
+        "url": "https://e-qanun.az/framework/46943",
+        "addedOn": "2026-12-13"
+      }
+    }
+  ]
+}

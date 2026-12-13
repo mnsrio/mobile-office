@@ -7,8 +7,8 @@ import {
   RuleNotInForceError,
   type Sector,
   selectVersion,
-  toQepik,
 } from '@mobil-office/core'
+import { dec, money } from '@/lib/parse'
 import type { Mode } from '@/state/prefs'
 
 export interface PayrollForm {
@@ -55,20 +55,6 @@ export type ComputeOutcome =
 const today = () => {
   const d = new Date()
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
-}
-
-/** Mənfi olmayan onluq ədəd, ən çox `decimals` rəqəm vergüldən sonra; boşdursa undefined, səhvdirsə NaN (səssiz yuvarlaqlaşdırma yoxdur). */
-const dec = (s: string, decimals: number) => {
-  const v = s.replace(/[\s\u00a0]/g, '').replace(',', '.')
-  if (v === '') return undefined
-  return new RegExp(`^\\d+${decimals ? `(?:\\.\\d{1,${decimals}})?` : ''}$`).test(v) ? Number(v) : NaN
-}
-const money = (s: string) => {
-  try {
-    return toQepik(s)
-  } catch {
-    return NaN
-  }
 }
 
 function detailedInput(form: PayrollForm, errors: FieldErrors): Omit<PayrollInput, 'baseSalary'> {

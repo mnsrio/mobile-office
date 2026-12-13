@@ -89,7 +89,8 @@
     "vat": "ƏDV",
     "simplified": "Sadələşdirilmiş vergi",
     "penalty": "Vergi cərimələri",
-    "currency": "Məzənnə"
+    "currency": "Məzənnə",
+    "invoice": "Faktura"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -276,5 +277,28 @@
     "loadError": "Məzənnələri yükləmək olmadı. İnternet bağlantısını yoxlayın.",
     "asOf": "Mərkəzi Bankın {{date}} tarixdən etibarən rəsmi məzənnələri. Banklarda alış-satış məzənnəsi fərqlənə bilər.",
     "old": "Diqqət: məzənnələr {{date}} tarixlidir və köhnə ola bilər."
+  },
+  "invoice": {
+    "title": "Ödəniş üçün hesab-faktura",
+    "docTitle": "HESAB-FAKTURA",
+    "number": "Faktura nömrəsi",
+    "date": "Tarix",
+    "dueDate": "Ödəniş müddəti",
+    "seller": "Satıcı",
+    "buyer": "Alıcı",
+    "partyHint": "Ad, VÖEN, ünvan, bank rekvizitləri",
+    "description": "Mal / xidmət",
+    "qty": "Miqdar",
+    "unit": "Ölçü vahidi",
+    "price": "Qiymət, ₼",
+    "amount": "Məbləğ, ₼",
+    "line": "Sətir {{n}}",
+    "add": "Sətir əlavə et",
+    "remove": "Sil",
+    "withVat": "ƏDV ödəyicisiyəm — ƏDV əlavə et",
+    "subtotal": "Cəmi (ƏDV-siz)",
+    "vat": "ƏDV {{rate}}%",
+    "total": "Ödənilməli məbləğ",
+    "note": "Bu, ödəniş üçün hesab-fakturadır. Vergi Məcəlləsinin 71-1-ci maddəsi ilə tələb olunan elektron qaimə-faktura vergi orqanının sistemində ayrıca tərtib edilir; bu sənəd onu əvəz etmir."
   }
 }

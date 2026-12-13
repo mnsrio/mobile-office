@@ -1,6 +1,58 @@
 {
-  "app": { "title": "Mobil Office" },
-  "mode": { "simple": "Sadə", "detailed": "Ətraflı", "label": "Rejim" },
-  "lang": { "label": "Dil" },
-  "disclaimer": "Hesablamalar məlumat xarakterlidir, rəsmi məsləhət deyil. Qaydalar və mənbələr hər nəticənin yanında göstərilir."
+  "app": {
+    "title": "Mobil Office"
+  },
+  "mode": {
+    "simple": "Sadə",
+    "detailed": "Ətraflı",
+    "label": "Rejim"
+  },
+  "lang": {
+    "label": "Dil"
+  },
+  "disclaimer": "Hesablamalar məlumat xarakterlidir, rəsmi məsləhət deyil. Qaydalar və mənbələr hər nəticənin yanında göstərilir.",
+  "payroll": {
+    "title": "Əmək haqqı kalkulyatoru",
+    "direction": "İstiqamət",
+    "grossToNet": "Gross → Net",
+    "netToGross": "Net → Gross",
+    "amountGross": "Məbləğ (gross, ₼)",
+    "amountNet": "Məbləğ (net — əlinizə keçən, ₼)",
+    "sector": "Harada işləyirsiniz?",
+    "sectorPublic": "Dövlət və ya neft-qaz sektoru",
+    "sectorPrivate": "Özəl sektor (qeyri-neft-qaz)",
+    "date": "Hesablama tarixi",
+    "workedDays": "İşlənmiş günlər",
+    "normDays": "Aylıq iş günü norması",
+    "bonus": "Mükafat (₼)",
+    "overtimeHours": "İş vaxtından artıq saatlar",
+    "normHours": "Aylıq iş saatı norması",
+    "overtimeMultiplier": "Artıq iş əmsalı (ən azı 2)",
+    "exemptions": "Vergi güzəştləri",
+    "mainWorkplace": "Əsas iş yeridir (əmək kitabçası buradadır)",
+    "unionFee": "Həmkarlar haqqı (%)",
+    "net": "Əlinizə keçəcək",
+    "gross": "Hesablanmalı gross maaş",
+    "deductions": "Tutulmalar",
+    "employerSide": "İşəgötürənin ödədiyi",
+    "taxable": "Vergi tutulan gəlir",
+    "grossTotal": "Hesablanmış gross",
+    "employerCost": "İşəgötürənə ümumi xərc",
+    "grossParts": "Maaş {{salary}} + artıq iş {{overtime}} + mükafat {{bonus}}",
+    "diff": "Yuvarlaqlaşdırma üzündən net hədəfdən {{diff}} ₼ çox çıxır.",
+    "userEntered": "istifadəçinin daxil etdiyi faiz",
+    "lines": {
+      "income_tax": "Gəlir vergisi",
+      "dsmf": "Sosial sığorta (DSMF)",
+      "unemployment": "İşsizlikdən sığorta",
+      "health": "İcbari tibbi sığorta",
+      "union_fee": "Həmkarlar təşkilatı haqqı"
+    },
+    "simpleNote": "Ətraflı rejimdə tarix, mükafat, artıq iş, güzəştlər və mənbələr görünür."
+  },
+  "errors": {
+    "amount": "Məbləği düzgün yazın, məsələn 1 500,50",
+    "ruleNotInForce": "Bu tarix üçün qaydalar yüklənməyib. Hazırda 2026-01-01-dən sonrakı tarixlər hesablanır.",
+    "invalid": "Daxil edilən məlumatı yoxlayın"
+  }
 }

@@ -1,0 +1,21 @@
+{
+  "id": "simplified-tax",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2028-12-31",
+      "value": {
+        "generalPermille": 20,
+        "tradeCateringPermille": 80,
+        "posServicesPermille": 60,
+        "eligibilityThreshold": 20000000
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Vergi Məcəlləsi",
+        "article": "maddə 218.1 (ödəyicilər, 200 000 ₼), 219.1 (vergitutma obyekti), 220.1 (2%), 220.1-1 (8%; POS ilə əhaliyə xidmətlər 2026-01-01-dən 3 il 6%)",
+        "url": "https://e-qanun.az/framework/46948",
+        "addedOn": "2026-12-13"
+      }
+    }
+  ]
+}

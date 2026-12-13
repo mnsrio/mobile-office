@@ -118,3 +118,61 @@ export function calculatePayroll(input: PayrollInput, rules: PayrollRules = load
     employerCost: gross + sum('employer'),
   }
 }
+
+export interface GrossFromNetResult {
+  baseSalary: Qepik
+  result: PayrollResult
+  /** result.net − targetNet (≥ 0): yuvarlaqlaşdırma üzündən dəqiq hədəf tutulmaya bilər */
+  diff: Qepik
+}
+
+/**
+ * net-i >= targetNet olan ən kiçik baseSalary.
+ * Net gross-a görə monoton deyil: 200 ₼ azadolma (VM 102.1.6) gross həddi keçəndə itir.
+ * Ona görə həddən aşağı və yuxarı hissələrdə ayrıca ikili axtarış aparılır; hər hissədə net artandır.
+ */
+export function grossFromNet(
+  targetNet: Qepik,
+  input: Omit<PayrollInput, 'baseSalary'>,
+  rules: PayrollRules = loadPayrollRules(),
+): GrossFromNetResult {
+  if (!isQepik(targetNet)) fail('Net məbləğ mənfi olmayan tam qəpik olmalıdır')
+  const calc = (baseSalary: Qepik) => calculatePayroll({ ...input, baseSalary }, rules)
+  const ok = (b: Qepik) => calc(b).net >= targetNet
+  /** [lo, hi] aralığında ok olan ən kiçik dəyər; hi ok deyilsə null. */
+  const search = (lo: Qepik, hi: Qepik): Qepik | null => {
+    if (lo > hi || !ok(hi)) return null
+    const start = lo
+    while (lo < hi) {
+      const mid = Math.floor((lo + hi) / 2)
+      if (ok(mid)) hi = mid
+      else lo = mid + 1
+    }
+    // Hər tutulma ayrıca yuvarlaqlaşdırıldığından net qəpik səviyyəsində bir neçə qəpik geri düşə bilir;
+    // ikili axtarış sonrakı sərhədə düşə bilər, ona görə geriyə qısa pəncərə yoxlanılır.
+    // shortcut: 50 qəpiklik pəncərə 4 tutulmanın yuvarlaqlaşdırma sıçrayışlarını örtür; yeni tutulma növləri artarsa yenidən bax.
+    let best = lo
+    for (let b = lo - 1; b >= Math.max(start, lo - 50); b--) if (ok(b)) best = b
+    return best
+  }
+
+  // Yuxarı sərhəd: net ok olana qədər ikiqat artır
+  let hi = Math.max(100, targetNet * 2)
+  while (!ok(hi)) hi *= 2
+
+  // Həddin baseSalary-dəki yeri: gross <= maxMonthlyIncome olan ən böyük baseSalary
+  const cliff = selectVersion(rules.basicExemption, input.date).value.maxMonthlyIncome
+  let lo = 0
+  let top = hi
+  if (calc(0).gross > cliff) top = -1
+  else {
+    while (lo < top) {
+      const mid = Math.ceil((lo + top) / 2)
+      if (calc(mid).gross <= cliff) lo = mid
+      else top = mid - 1
+    }
+  }
+  const baseSalary = (top >= 0 ? search(0, Math.min(top, hi)) : null) ?? search(top + 1, hi)!
+  const result = calc(baseSalary)
+  return { baseSalary, result, diff: result.net - targetNet }
+}

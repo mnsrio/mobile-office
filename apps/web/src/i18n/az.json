@@ -65,7 +65,9 @@
     "unreachable": "İşlənmiş gün 0 olduqda bu net məbləğə çatmaq mümkün deyil",
     "leaveDays": "Gün sayını müsbət tam ədəd kimi yazın",
     "months": "Ay sayı 1 ilə 12 arasında tam ədəd olmalıdır",
-    "seniority": "Stajı tam il kimi yazın"
+    "seniority": "Stajı tam il kimi yazın",
+    "excludedDays": "Çıxılan günləri tam ədəd kimi yazın",
+    "sickRuleNotInForce": "01.05.2026-dan əvvəl başlayan xəstəlik üçün qaydalar hələ əlavə olunmayıb."
   },
   "history": {
     "title": "Tarixçə",
@@ -78,7 +80,8 @@
     "label": "Alətlər",
     "payroll": "Əmək haqqı",
     "calendar": "İstehsalat təqvimi",
-    "vacation": "Məzuniyyət haqqı"
+    "vacation": "Məzuniyyət haqqı",
+    "sick": "Xəstəlik vərəqəsi"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -121,5 +124,21 @@
     "entitlement": "Hüquq",
     "daysUnit": "gün",
     "apply": "Tətbiq et"
+  },
+  "sick": {
+    "title": "Xəstəlik vərəqəsi üzrə müavinət",
+    "gross": "Aylıq qazanc (son 12 ay, ₼)",
+    "start": "Xəstəliyin ilk günü",
+    "days": "Xəstəlik günləri (təqvim)",
+    "salary": "Aylıq vəzifə maaşı (tavan üçün, ₼)",
+    "excludedDays": "Dövrdə çıxılan günlər (əvvəlki xəstəlik, doğum məzuniyyəti)",
+    "note": "Müavinət 100% ödənilir; ən azı 6 ay sığorta stajı tələb olunur. Qazancın son 12 ayda eyni olduğu fərz edilir. 01.05.2026-dan əvvəl başlayan xəstəlik üçün köhnə qaydalar hələ əlavə olunmayıb.",
+    "amount": "Müavinət",
+    "capped": "Aylıq tavan tətbiq olunub ({{cap}} ₼): vəzifə maaşının 2 misli və minimum pensiyanın 25 mislindən az olanı.",
+    "employer": "İşəgötürən ödəyir (ilk 14 gün)",
+    "fund": "DSMF ödəyir (qalan günlər)",
+    "daily": "Bir günlük",
+    "earnings": "Qazanc: DSMF haqqının 4 misli ({{from}}–{{to}})",
+    "divisor": "Bölən təqvim günləri"
   }
 }

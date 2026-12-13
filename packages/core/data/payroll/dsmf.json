@@ -2,6 +2,54 @@
   "id": "dsmf",
   "versions": [
     {
+      "effectiveFrom": "2025-01-01",
+      "effectiveTo": "2025-12-31",
+      "value": {
+        "public": {
+          "employee": [
+            {
+              "upTo": null,
+              "ratePermille": 30
+            }
+          ],
+          "employer": [
+            {
+              "upTo": null,
+              "ratePermille": 220
+            }
+          ]
+        },
+        "private": {
+          "employee": [
+            {
+              "upTo": 20000,
+              "ratePermille": 30
+            },
+            {
+              "upTo": null,
+              "ratePermille": 100
+            }
+          ],
+          "employer": [
+            {
+              "upTo": 20000,
+              "ratePermille": 220
+            },
+            {
+              "upTo": null,
+              "ratePermille": 150
+            }
+          ]
+        }
+      },
+      "source": {
+        "law": "“Sosial sığorta haqqında” Azərbaycan Respublikasının Qanunu (297-VIIQD-dən əvvəlki redaksiya)",
+        "article": "14.3, 14.4",
+        "url": "https://e-qanun.az/framework/3813",
+        "addedOn": "2026-12-13"
+      }
+    },
+    {
       "effectiveFrom": "2026-01-01",
       "value": {
         "public": {

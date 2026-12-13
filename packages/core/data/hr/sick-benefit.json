@@ -1,0 +1,23 @@
+{
+  "id": "sick-benefit",
+  "versions": [
+    {
+      "effectiveFrom": "2026-05-01",
+      "value": {
+        "employerDays": 14,
+        "ratePermille": 1000,
+        "dsmfMultiple": 4,
+        "quarters": 4,
+        "salaryCapMultiple": 2,
+        "pensionCapMultiple": 25,
+        "minInsuredMonths": 6
+      },
+      "source": {
+        "law": "NK-nın 1998-ci il 189 nömrəli qərarı ilə təsdiq edilmiş Qayda (NK-nın 30.01.2026 tarixli 31 nömrəli qərarı ilə yeni redaksiya)",
+        "article": "1.5, 2.5, 2.7, 2.8, 2.10, 2.16",
+        "url": "https://e-qanun.az/framework/61295",
+        "addedOn": "2026-12-13"
+      }
+    }
+  ]
+}

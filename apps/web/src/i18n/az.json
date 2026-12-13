@@ -81,7 +81,8 @@
     "payroll": "Əmək haqqı",
     "calendar": "İstehsalat təqvimi",
     "vacation": "Məzuniyyət haqqı",
-    "sick": "Xəstəlik vərəqəsi"
+    "sick": "Xəstəlik vərəqəsi",
+    "severance": "İşdən çıxma"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -140,5 +141,32 @@
     "daily": "Bir günlük",
     "earnings": "Qazanc: DSMF haqqının 4 misli ({{from}}–{{to}})",
     "divisor": "Bölən təqvim günləri"
+  },
+  "severance": {
+    "title": "İşdən çıxma kompensasiyası",
+    "reason": "Xitam əsası",
+    "reasons": {
+      "redundancy": "İşçilərin sayının və ya ştatların ixtisarı (ƏM 70 \"b\")",
+      "liquidation": "Müəssisənin ləğvi (ƏM 70 \"a\")",
+      "conditionsChanged": "Əmək şəraitinin dəyişməsi (ƏM 68.2 \"c\")",
+      "ownerChange": "Mülkiyyətçinin dəyişməsi (ƏM 68.2 \"ç\")",
+      "military": "Hərbi və ya alternativ xidmətə çağırış (ƏM 74.1 \"a\")",
+      "longIllness": "6 aydan çox əmək qabiliyyətinin itirilməsi (ƏM 74.1 \"c\")",
+      "death": "İşçinin vəfatı — vərəsələrə (ƏM 74.1 \"e\")",
+      "other": "Digər əsas (öz arzusu və s.) — yalnız məzuniyyət kompensasiyası"
+    },
+    "avgMonthly": "Orta aylıq əmək haqqı (₼)",
+    "seniority": "Bu işəgötürəndə əmək stajı (tam il)",
+    "unusedDays": "İstifadə edilməmiş əsas məzuniyyət günləri",
+    "date": "İşdən çıxma tarixi",
+    "leaveEarnings": "Məzuniyyət kompensasiyası üçün son tam ayların qazancı (₼)",
+    "noticeInLieu": "İşçinin razılığı ilə xəbərdarlıq müddəti əvəzinə ödəniş (ƏM 77.4)",
+    "note": "Qanundakı məbləğlər minimumdur; kollektiv və ya əmək müqaviləsində daha çox nəzərdə tutula bilər (ƏM 77.6). Əlavə məzuniyyətlər (115–117) kompensasiya olunmur (ƏM 144.3).",
+    "total": "Cəmi ödəniş",
+    "severance": "İşdənçıxarma müavinəti (orta aylıq × {{x}})",
+    "inLieu": "Xəbərdarlıq müddəti əvəzinə",
+    "unusedLeave": "İstifadə edilməmiş məzuniyyət kompensasiyası",
+    "noticeWeeks_one": "İşçi ən azı {{count}} təqvim həftəsi əvvəl rəsmi xəbərdar edilməlidir (ƏM 77.1).",
+    "noticeWeeks_other": "İşçi ən azı {{count}} təqvim həftəsi əvvəl rəsmi xəbərdar edilməlidir (ƏM 77.1)."
   }
 }

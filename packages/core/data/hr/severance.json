@@ -1,0 +1,190 @@
+{
+  "id": "severance",
+  "versions": [
+    {
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-01-15",
+      "value": {
+        "bySeniority": {
+          "liquidation": [
+            {
+              "minYears": 0,
+              "permille": 1000
+            },
+            {
+              "minYears": 1,
+              "permille": 1400
+            },
+            {
+              "minYears": 5,
+              "permille": 1700
+            },
+            {
+              "minYears": 10,
+              "permille": 2000
+            }
+          ],
+          "redundancy": [
+            {
+              "minYears": 0,
+              "permille": 1000
+            },
+            {
+              "minYears": 1,
+              "permille": 1400
+            },
+            {
+              "minYears": 5,
+              "permille": 1700
+            },
+            {
+              "minYears": 10,
+              "permille": 2000
+            }
+          ]
+        },
+        "fixed": {
+          "conditionsChanged": 2000,
+          "longIllness": 2000,
+          "military": 2000,
+          "ownerChange": 3000,
+          "death": 3000
+        },
+        "noticeWeeks": [
+          {
+            "minYears": 0,
+            "weeks": 2
+          },
+          {
+            "minYears": 1,
+            "weeks": 4
+          },
+          {
+            "minYears": 5,
+            "weeks": 6
+          },
+          {
+            "minYears": 10,
+            "weeks": 9
+          }
+        ],
+        "noticeInLieu": [
+          {
+            "minYears": 0,
+            "permille": 500
+          },
+          {
+            "minYears": 1,
+            "permille": 900
+          },
+          {
+            "minYears": 5,
+            "permille": 1400
+          },
+          {
+            "minYears": 10,
+            "permille": 2000
+          }
+        ]
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Əmək Məcəlləsi (332-VIIQD-dən əvvəlki redaksiya)",
+        "article": "77.1, 77.3, 77.4, 77.7, 144.2–144.3",
+        "url": "https://e-qanun.az/framework/46943",
+        "addedOn": "2026-12-13"
+      }
+    },
+    {
+      "effectiveFrom": "2026-01-16",
+      "value": {
+        "bySeniority": {
+          "liquidation": [
+            {
+              "minYears": 0,
+              "permille": 1000
+            },
+            {
+              "minYears": 1,
+              "permille": 1400
+            },
+            {
+              "minYears": 5,
+              "permille": 1700
+            },
+            {
+              "minYears": 10,
+              "permille": 2000
+            }
+          ],
+          "redundancy": [
+            {
+              "minYears": 0,
+              "permille": 1000
+            },
+            {
+              "minYears": 1,
+              "permille": 1400
+            },
+            {
+              "minYears": 5,
+              "permille": 1700
+            },
+            {
+              "minYears": 10,
+              "permille": 2000
+            }
+          ]
+        },
+        "fixed": {
+          "conditionsChanged": 2000,
+          "longIllness": 2000,
+          "military": 3000,
+          "ownerChange": 3000,
+          "death": 3000
+        },
+        "noticeWeeks": [
+          {
+            "minYears": 0,
+            "weeks": 2
+          },
+          {
+            "minYears": 1,
+            "weeks": 4
+          },
+          {
+            "minYears": 5,
+            "weeks": 6
+          },
+          {
+            "minYears": 10,
+            "weeks": 9
+          }
+        ],
+        "noticeInLieu": [
+          {
+            "minYears": 0,
+            "permille": 500
+          },
+          {
+            "minYears": 1,
+            "permille": 900
+          },
+          {
+            "minYears": 5,
+            "permille": 1400
+          },
+          {
+            "minYears": 10,
+            "permille": 2000
+          }
+        ]
+      },
+      "source": {
+        "law": "Azərbaycan Respublikasının Əmək Məcəlləsi (30.12.2025 tarixli 332-VIIQD nömrəli Qanunla, 16.01.2026-da dərc)",
+        "article": "77.1, 77.3, 77.4, 77.7, 144.2–144.3",
+        "url": "https://e-qanun.az/framework/46943",
+        "addedOn": "2026-12-13"
+      }
+    }
+  ]
+}

@@ -54,5 +54,12 @@
     "amount": "Məbləği düzgün yazın, məsələn 1 500,50",
     "ruleNotInForce": "Bu tarix üçün qaydalar yüklənməyib. Hazırda 2026-01-01-dən sonrakı tarixlər hesablanır.",
     "invalid": "Daxil edilən məlumatı yoxlayın"
+  },
+  "history": {
+    "title": "Tarixçə",
+    "save": "Tarixçəyə saxla",
+    "clear": "Tarixçəni sil",
+    "confirmClear": "Bütün tarixçə silinsin? Bunu geri qaytarmaq olmaz.",
+    "note": "Tarixçə yalnız bu brauzerdə saxlanılır."
   }
 }

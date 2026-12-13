@@ -1,9 +1,12 @@
 import { useId, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { NativeSelect, NativeSelectOption } from '@/components/ui/native-select'
+import { HistoryList } from '@/history/HistoryList'
+import { addEntry, clearAll, type HistoryEntry, listEntries } from '@/history/store'
 import { type Lang, usePrefs } from '@/state/prefs'
 import { compute, exemptionsFor, initialForm, type PayrollForm } from './compute'
 import { ResultView } from './ResultView'
@@ -16,6 +19,24 @@ export function Payroll() {
   const id = useId()
   const outcome = compute(form, mode)
   const lang = i18n.language as Lang
+  const [history, setHistory] = useState(listEntries)
+
+  const current = (): HistoryEntry | null =>
+    outcome.kind === 'ok' ? { tool: 'payroll', input: outcome.input, result: outcome.result, at: new Date().toISOString() } : null
+  const save = () => {
+    const e = current()
+    if (!e) return
+    addEntry(e)
+    setHistory(listEntries())
+  }
+  // pdfmake/xlsx böyükdür: yalnız ixrac zamanı yüklənir
+  const exportAs = async (kind: 'pdf' | 'xlsx') => {
+    const e = current()
+    if (!e) return
+    const x = await import('@/export')
+    const blob = kind === 'pdf' ? await x.exportPayrollPdf(e, lang) : x.exportPayrollXlsx(e, lang)
+    x.download(blob, `mobil-office-${e.input.date}.${kind}`)
+  }
 
   const text = (k: keyof PayrollForm, label: string, inputMode: 'decimal' | 'numeric' = 'decimal') => (
     <div className="flex flex-col gap-1.5">
@@ -108,8 +129,16 @@ export function Payroll() {
         </p>
       )}
       {outcome.kind === 'ok' && (
-        <ResultView result={outcome.result} mode={mode} direction={form.direction} diff={outcome.diff} baseSalary={outcome.input.baseSalary} />
+        <>
+          <ResultView result={outcome.result} mode={mode} direction={form.direction} diff={outcome.diff} baseSalary={outcome.input.baseSalary} />
+          <div className="flex flex-wrap gap-2">
+            <Button variant="outline" onClick={save}>{t('history.save')}</Button>
+            <Button variant="outline" onClick={() => void exportAs('pdf')}>PDF</Button>
+            {mode === 'detailed' && <Button variant="outline" onClick={() => void exportAs('xlsx')}>Excel</Button>}
+          </div>
+        </>
       )}
+      <HistoryList entries={history} onClear={() => { clearAll(); setHistory([]) }} />
     </div>
   )
 }

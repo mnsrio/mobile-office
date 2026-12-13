@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react'
 import { Layout } from '@/components/Layout'
 import { Calendar } from '@/pages/calendar/Calendar'
 import { Payroll } from '@/pages/payroll/Payroll'
+import { Penalty } from '@/pages/penalty/Penalty'
 import { Seniority } from '@/pages/seniority/Seniority'
 import { Severance } from '@/pages/severance/Severance'
 import { Templates } from '@/pages/templates/Templates'
@@ -12,7 +13,7 @@ import { Vacation } from '@/pages/vacation/Vacation'
 import { Vat } from '@/pages/vat/Vat'
 import { PrefsProvider } from '@/state/prefs'
 
-const pages = { payroll: Payroll, vacation: Vacation, sick: Sick, severance: Severance, seniority: Seniority, templates: Templates, calendar: Calendar, vat: Vat, simplified: Simplified }
+const pages = { payroll: Payroll, vacation: Vacation, sick: Sick, severance: Severance, seniority: Seniority, templates: Templates, calendar: Calendar, vat: Vat, simplified: Simplified, penalty: Penalty }
 export type PageId = keyof typeof pages
 const fromHash = (): PageId => (window.location.hash.slice(2) in pages ? (window.location.hash.slice(2) as PageId) : 'payroll')
 

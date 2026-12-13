@@ -87,7 +87,8 @@
     "seniority": "İş stajı",
     "templates": "Sənədlər",
     "vat": "ƏDV",
-    "simplified": "Sadələşdirilmiş vergi"
+    "simplified": "Sadələşdirilmiş vergi",
+    "penalty": "Vergi cərimələri"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -245,5 +246,22 @@
     "pos": "POS ilə əhaliyə xidmətlər ({{rate}}%)",
     "eligible": "Həcm həddi ({{limit}}) keçmir — sadələşdirilmiş vergi ödəyicisi olmaq hüququ var (VM 218.1.1).",
     "notEligible": "Həcm həddi ({{limit}}) keçir — ümumi qaydada sadələşdirilmiş vergi hüququ yoxdur, ƏDV qeydiyyatı tələb oluna bilər (VM 155.1, 218.1.1)."
+  },
+  "penalty": {
+    "title": "Vergi faizi və maliyyə sanksiyaları",
+    "unpaid": "Vaxtında ödənilməmiş vergi (₼)",
+    "dueDate": "Verginin son ödəmə günü",
+    "paidDate": "Ödəmə tarixi (və ya bu gün)",
+    "auditDetected": "Vergi yoxlaması zamanı aşkar edilib — faiz ən çox 1 il üçün (VM 59.2)",
+    "understated": "Hesabatda azaldılmış (yayındırılmış) vergi (₼)",
+    "monitoring": "Üfüqi monitorinq zamanı aşkar edilib — 25% (VM 58.1-1)",
+    "lateReturn": "Vergi hesabatı müddətində verilməyib (VM 57.1)",
+    "note": "Faiz son ödəmə günündən sonrakı hər gün üçün hesablanır; ödəmə günü də sayılır. Kameral yoxlama nəticəsində hesablanmış əlavə vergiyə 58.1 sanksiyası tətbiq edilmir. Cərimələri vergi orqanı tətbiq edir — bu, yalnız təxmini hesablamadır.",
+    "total": "Cəmi faiz və sanksiyalar",
+    "interest_one": "Faiz (gündə 0,1% × {{count}} gün)",
+    "interest_other": "Faiz (gündə 0,1% × {{count}} gün)",
+    "sanction": "Azaldılmış vergiyə görə sanksiya ({{rate}}%)",
+    "lateReturnFine": "Hesabat verilmədiyinə görə sanksiya",
+    "capped": "Yoxlamada aşkar edildiyi üçün faiz 1 illə məhdudlaşdırıldı (VM 59.2)."
   }
 }

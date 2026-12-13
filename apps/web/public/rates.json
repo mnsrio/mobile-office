@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-11",
+  "source": {
+    "law": "Azərbaycan Respublikasının Mərkəzi Bankı — xarici valyutaların rəsmi məzənnələri bülleteni",
+    "article": "11.12.2026 tarixdən etibarən",
+    "url": "https://www.cbar.az/currencies/11.12.2026.xml",
+    "addedOn": "2026-12-13"
+  },
+  "rates": [
+    {
+      "code": "USD",
+      "nominal": 1,
+      "name": "ABŞ dolları",
+      "value": "1.7"
+    },
+    {
+      "code": "EUR",
+      "nominal": 1,
+      "name": "Avro",
+      "value": "1.8315"
+    },
+    {
+      "code": "AUD",
+      "nominal": 1,
+      "name": "Avstraliya dolları",
+      "value": "1.1041"
+    },
+    {
+      "code": "BYN",
+      "nominal": 1,
+      "name": "Belarus rublu",
+      "value": "0.5672"
+    },
+    {
+      "code": "AED",
+      "nominal": 1,
+      "name": "BƏƏ dirhəmi",
+      "value": "0.4628"
+    },
+    {
+      "code": "KRW",
+      "nominal": 100,
+      "name": "Cənubi Koreya vonu",
+      "value": "0.1278"
+    },
+    {
+      "code": "CZK",
+      "nominal": 1,
+      "name": "Çexiya kronu",
+      "value": "0.0747"
+    },
+    {
+      "code": "CNY",
+      "nominal": 1,
+      "name": "Çin yuanı",
+      "value": "0.2544"
+    },
+    {
+      "code": "DKK",
+      "nominal": 1,
+      "name": "Danimarka kronu",
+      "value": "0.245"
+    },
+    {
+      "code": "GEL",
+      "nominal": 1,
+      "name": "Gürcü larisi",
+      "value": "0.6579"
+    },
+    {
+      "code": "HKD",
+      "nominal": 1,
+      "name": "Honq Konq dolları",
+      "value": "0.2171"
+    },
+    {
+      "code": "INR",
+      "nominal": 1,
+      "name": "Hindistan rupisi",
+      "value": "0.0184"
+    },
+    {
+      "code": "GBP",
+      "nominal": 1,
+      "name": "İngilis funt sterlinqi",
+      "value": "2.1939"
+    },
+    {
+      "code": "SEK",
+      "nominal": 1,
+      "name": "İsveç kronu",
+      "value": "0.1621"
+    },
+    {
+      "code": "CHF",
+      "nominal": 1,
+      "name": "İsveçrə frankı",
+      "value": "1.9659"
+    },
+    {
+      "code": "ILS",
+      "nominal": 1,
+      "name": "İsrail şekeli",
+      "value": "0.5117"
+    },
+    {
+      "code": "CAD",
+      "nominal": 1,
+      "name": "Kanada dolları",
+      "value": "1.1801"
+    },
+    {
+      "code": "KWD",
+      "nominal": 1,
+      "name": "Küveyt dinarı",
+      "value": "5.409"
+    },
+    {
+      "code": "KZT",
+      "nominal": 100,
+      "name": "Qazaxıstan tengəsi",
+      "value": "0.3631"
+    },
+    {
+      "code": "QAR",
+      "nominal": 1,
+      "name": "Qətər rialı",
+      "value": "0.4663"
+    },
+    {
+      "code": "KGS",
+      "nominal": 1,
+      "name": "Qırğız somu",
+      "value": "0.0194"
+    },
+    {
+      "code": "HUF",
+      "nominal": 100,
+      "name": "Macarıstan forinti",
+      "value": "0.4959"
+    },
+    {
+      "code": "MDL",
+      "nominal": 1,
+      "name": "Moldova leyi",
+      "value": "0.0921"
+    },
+    {
+      "code": "NOK",
+      "nominal": 1,
+      "name": "Norveç kronu",
+      "value": "0.1707"
+    },
+    {
+      "code": "UZS",
+      "nominal": 100,
+      "name": "Özbək somu",
+      "value": "0.014"
+    },
+    {
+      "code": "PKR",
+      "nominal": 100,
+      "name": "Pakistan rupisi",
+      "value": "0.6121"
+    },
+    {
+      "code": "PLN",
+      "nominal": 1,
+      "name": "Polşa zlotısı",
+      "value": "0.408"
+    },
+    {
+      "code": "RON",
+      "nominal": 1,
+      "name": "Rumıniya leyi",
+      "value": "0.3424"
+    },
+    {
+      "code": "RUB",
+      "nominal": 100,
+      "name": "Rusiya rublu",
+      "value": "2.0635"
+    },
+    {
+      "code": "RSD",
+      "nominal": 1,
+      "name": "Serbiya dinarı",
+      "value": "0.0156"
+    },
+    {
+      "code": "SGD",
+      "nominal": 1,
+      "name": "Sinqapur dolları",
+      "value": "1.3094"
+    },
+    {
+      "code": "SAR",
+      "nominal": 1,
+      "name": "Səudiyyə Ərəbistanı rialı",
+      "value": "0.4528"
+    },
+    {
+      "code": "SDR",
+      "nominal": 1,
+      "name": "SDR (BVF-nin xüsusi borcalma hüquqları)",
+      "value": "2.2739"
+    },
+    {
+      "code": "TRY",
+      "nominal": 1,
+      "name": "Türk lirəsi",
+      "value": "0.0332"
+    },
+    {
+      "code": "TMT",
+      "nominal": 1,
+      "name": "Türkmənistan manatı",
+      "value": "0.4857"
+    },
+    {
+      "code": "UAH",
+      "nominal": 1,
+      "name": "Ukrayna qrivnası",
+      "value": "0.0376"
+    },
+    {
+      "code": "JPY",
+      "nominal": 100,
+      "name": "Yapon yeni",
+      "value": "1.0516"
+    },
+    {
+      "code": "NZD",
+      "nominal": 1,
+      "name": "Yeni Zelandiya dolları",
+      "value": "0.9102"
+    }
+  ]
+}

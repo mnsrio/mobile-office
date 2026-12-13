@@ -88,7 +88,8 @@
     "templates": "Sənədlər",
     "vat": "ƏDV",
     "simplified": "Sadələşdirilmiş vergi",
-    "penalty": "Vergi cərimələri"
+    "penalty": "Vergi cərimələri",
+    "currency": "Məzənnə"
   },
   "calendar": {
     "title": "İstehsalat təqvimi",
@@ -263,5 +264,17 @@
     "sanction": "Azaldılmış vergiyə görə sanksiya ({{rate}}%)",
     "lateReturnFine": "Hesabat verilmədiyinə görə sanksiya",
     "capped": "Yoxlamada aşkar edildiyi üçün faiz 1 illə məhdudlaşdırıldı (VM 59.2)."
+  },
+  "currency": {
+    "title": "Valyuta çeviricisi (CBAR rəsmi məzənnəsi)",
+    "amount": "Məbləğ",
+    "from": "Hansı valyutadan",
+    "to": "Hansı valyutaya",
+    "swap": "Valyutaları dəyiş",
+    "azn": "Azərbaycan manatı",
+    "loading": "Məzənnələr yüklənir…",
+    "loadError": "Məzənnələri yükləmək olmadı. İnternet bağlantısını yoxlayın.",
+    "asOf": "Mərkəzi Bankın {{date}} tarixdən etibarən rəsmi məzənnələri. Banklarda alış-satış məzənnəsi fərqlənə bilər.",
+    "old": "Diqqət: məzənnələr {{date}} tarixlidir və köhnə ola bilər."
   }
 }

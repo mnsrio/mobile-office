@@ -1,12 +1,25 @@
 import './i18n'
+import { useEffect, useState } from 'react'
 import { Layout } from '@/components/Layout'
+import { Calendar } from '@/pages/calendar/Calendar'
 import { Payroll } from '@/pages/payroll/Payroll'
 import { PrefsProvider } from '@/state/prefs'
 
+const pages = { payroll: Payroll, calendar: Calendar }
+export type PageId = keyof typeof pages
+const fromHash = (): PageId => (window.location.hash.slice(2) in pages ? (window.location.hash.slice(2) as PageId) : 'payroll')
+
 export default function App() {
+  const [page, setPage] = useState(fromHash)
+  useEffect(() => {
+    const on = () => setPage(fromHash())
+    window.addEventListener('hashchange', on)
+    return () => window.removeEventListener('hashchange', on)
+  }, [])
+  const Page = pages[page]
   return (
     <PrefsProvider>
-      <Layout><Payroll /></Layout>
+      <Layout page={page}><Page /></Layout>
     </PrefsProvider>
   )
 }

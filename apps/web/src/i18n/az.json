@@ -70,5 +70,30 @@
     "clear": "Tarixçəni sil",
     "confirmClear": "Bütün tarixçə silinsin? Bunu geri qaytarmaq olmaz.",
     "note": "Tarixçə yalnız bu brauzerdə saxlanılır."
+  },
+  "nav": {
+    "label": "Alətlər",
+    "payroll": "Əmək haqqı",
+    "calendar": "İstehsalat təqvimi"
+  },
+  "calendar": {
+    "title": "İstehsalat təqvimi",
+    "year": "İl",
+    "month": "Ay",
+    "workDays": "İş günləri",
+    "normHours": "İş vaxtı norması",
+    "hours": "saat",
+    "weekdays": "B.e,Ç.a,Ç,C.a,C,Ş,B",
+    "notPublished": "{{year}}-ci il üçün rəsmi istehsalat təqvimi hələ əlavə olunmayıb.",
+    "source": "Mənbə",
+    "kind": {
+      "work": "İş günü",
+      "short": "Qısaldılmış iş günü (−1 saat)",
+      "weekend": "Həftə sonu",
+      "holiday": "Bayram",
+      "mourning": "Ümumxalq hüzn günü",
+      "rest": "Keçirilmiş istirahət günü"
+    },
+    "months": "Yanvar,Fevral,Mart,Aprel,May,İyun,İyul,Avqust,Sentyabr,Oktyabr,Noyabr,Dekabr"
   }
 }

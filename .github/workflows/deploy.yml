@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # CBAR məzənnələri hər gün yenilənir: 01:17 Bakı vaxtı
+  schedule:
+    - cron: '17 21 * * *'
 permissions:
   contents: read
   pages: write
@@ -19,6 +22,8 @@ jobs:
         with: { node-version: 22, cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
+      - name: CBAR məzənnələri
+        run: node scripts/fetch-cbar.mjs || echo "::warning::CBAR bülleteni yüklənmədi, repodakı məzənnələr istifadə olunur"
       - run: pnpm --filter web build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
